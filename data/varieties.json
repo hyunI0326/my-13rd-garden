@@ -1,0 +1,4610 @@
+[
+ {
+  "id": "v1033",
+  "name": "골드리프(Gold Leaf)",
+  "nameKo": "골드리프",
+  "nameEn": "Gold Leaf",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "황색",
+  "colorRaws": [
+   "황색"
+  ],
+  "colorGroup": "노랑",
+  "colorGroupConflict": false,
+  "country": "독일",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1033&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1033&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1033",
+  "gardens": [
+   {
+    "code": "C03",
+    "god": "포세이돈",
+    "listNo": "1033",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v1007",
+  "name": "골든 플러쉬(Golden Flush)",
+  "nameKo": "골든 플러쉬",
+  "nameEn": "Golden Flush",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "황색",
+  "colorRaws": [
+   "황색"
+  ],
+  "colorGroup": "노랑",
+  "colorGroupConflict": false,
+  "country": "네덜란드",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1007&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1007&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1007",
+  "gardens": [
+   {
+    "code": "C02",
+    "god": "헤라",
+    "listNo": "1007",
+    "lineage": "FL"
+   },
+   {
+    "code": "C09",
+    "god": "아테나",
+    "listNo": "1122",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v938",
+  "name": "골든보더(Golden Border)",
+  "nameKo": "골든보더",
+  "nameEn": "Golden Border",
+  "lineage": "LA",
+  "lineageStatus": "ok",
+  "lineages": [
+   "LA"
+  ],
+  "colorRaw": "황색",
+  "colorRaws": [
+   "황색"
+  ],
+  "colorGroup": "노랑",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1121&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1121&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1121",
+  "gardens": [
+   {
+    "code": "C09",
+    "god": "아테나",
+    "listNo": "1121",
+    "lineage": "LA"
+   },
+   {
+    "code": "C10",
+    "god": "디오니소스",
+    "listNo": "1060",
+    "lineage": "LA"
+   },
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "938",
+    "lineage": "LA"
+   }
+  ]
+ },
+ {
+  "id": "v999",
+  "name": "골든채피(Golden Chappy)",
+  "nameKo": "골든채피",
+  "nameEn": "Golden Chappy",
+  "lineage": "LA",
+  "lineageStatus": "ok",
+  "lineages": [
+   "LA"
+  ],
+  "colorRaw": "황금색, 연노랑",
+  "colorRaws": [
+   "황금색, 연노랑"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "네덜란드",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=999&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=999&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=999",
+  "gardens": [
+   {
+    "code": "C01",
+    "god": "제우스",
+    "listNo": "999",
+    "lineage": "LA"
+   },
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "1092",
+    "lineage": "LA"
+   }
+  ]
+ },
+ {
+  "id": "v1031",
+  "name": "그라프 레너트(Graf Lennart)",
+  "nameKo": "그라프 레너트",
+  "nameEn": "Graf Lennart",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "밝은 적색",
+  "colorRaws": [
+   "밝은 적색"
+  ],
+  "colorGroup": "빨강",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1031&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1031&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1031",
+  "gardens": [
+   {
+    "code": "C06",
+    "god": "헤파이토스",
+    "listNo": "1031",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v975",
+  "name": "기 드 모파상(Guy de Maupassant)",
+  "nameKo": "기 드 모파상",
+  "nameEn": "Guy de Maupassant",
+  "lineage": "AT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "AT"
+  ],
+  "colorRaw": "핑크",
+  "colorRaws": [
+   "핑크"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=975&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=975&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=975",
+  "gardens": [
+   {
+    "code": "C05",
+    "god": "아레스",
+    "listNo": "975",
+    "lineage": "AT"
+   }
+  ]
+ },
+ {
+  "id": "v1038",
+  "name": "기테 드 프랑스(Gites de France)",
+  "nameKo": "기테 드 프랑스",
+  "nameEn": "Gites de France",
+  "lineage": "CL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "CL"
+  ],
+  "colorRaw": "진분홍색",
+  "colorRaws": [
+   "진분홍색"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1038&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1038&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1038",
+  "gardens": [
+   {
+    "code": "C08",
+    "god": "아르테미스",
+    "listNo": "1038",
+    "lineage": "CL"
+   }
+  ]
+ },
+ {
+  "id": "v1062",
+  "name": "녹아웃(Knock Out)",
+  "nameKo": "녹아웃",
+  "nameEn": "Knock Out",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "로즈핑크",
+  "colorRaws": [
+   "로즈핑크"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1062&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1062&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1062",
+  "gardens": [
+   {
+    "code": "C02",
+    "god": "헤라",
+    "listNo": "1062",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v1102",
+  "name": "니콜로 파가니니(Niccolo Paganini)",
+  "nameKo": "니콜로 파가니니",
+  "nameEn": "Niccolo Paganini",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "적색",
+  "colorRaws": [
+   "적색"
+  ],
+  "colorGroup": "빨강",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1102&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1102&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1102",
+  "gardens": [
+   {
+    "code": "C10",
+    "god": "디오니소스",
+    "listNo": "1102",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v1021",
+  "name": "다이나마이트(Dynamite)",
+  "nameKo": "다이나마이트",
+  "nameEn": "Dynamite",
+  "lineage": "CL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "CL"
+  ],
+  "colorRaw": "적색",
+  "colorRaws": [
+   "적색"
+  ],
+  "colorGroup": "빨강",
+  "colorGroupConflict": false,
+  "country": "미국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1055&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1055&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1055",
+  "gardens": [
+   {
+    "code": "C07",
+    "god": "아폴론",
+    "listNo": "1055",
+    "lineage": "CL"
+   },
+   {
+    "code": "C12",
+    "god": "아프로디테",
+    "listNo": "1021",
+    "lineage": "CL"
+   }
+  ]
+ },
+ {
+  "id": "v1048",
+  "name": "댄싱 걸 오브 이주(Dancing Girl of Izu)",
+  "nameKo": "댄싱 걸 오브 이주",
+  "nameEn": "Dancing Girl of Izu",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "황색",
+  "colorRaws": [
+   "황색"
+  ],
+  "colorGroup": "노랑",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1048&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1048&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1048",
+  "gardens": [
+   {
+    "code": "C03",
+    "god": "포세이돈",
+    "listNo": "1048",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v1119",
+  "name": "데저트 피스(Desert Peace)",
+  "nameKo": "데저트 피스",
+  "nameEn": "Desert Peace",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "황색, 홍색",
+  "colorRaws": [
+   "황색, 홍색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1119&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1119&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1119",
+  "gardens": [
+   {
+    "code": "C09",
+    "god": "아테나",
+    "listNo": "1119",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1020",
+  "name": "드림위버(Dream Weaver)",
+  "nameKo": "드림위버",
+  "nameEn": "Dream Weaver",
+  "lineage": "CL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "CL"
+  ],
+  "colorRaw": "옅은 분홍",
+  "colorRaws": [
+   "옅은 분홍"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "미국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1020&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1020&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1020",
+  "gardens": [
+   {
+    "code": "C06",
+    "god": "헤파이토스",
+    "listNo": "1020",
+    "lineage": "CL"
+   }
+  ]
+ },
+ {
+  "id": "v955",
+  "name": "라벤더 드림(Lavender Dream)",
+  "nameKo": "라벤더 드림",
+  "nameEn": "Lavender Dream",
+  "lineage": "CL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "CL"
+  ],
+  "colorRaw": "라벤더 자색",
+  "colorRaws": [
+   "라벤더 자색"
+  ],
+  "colorGroup": "보라",
+  "colorGroupConflict": false,
+  "country": "네덜란드",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=955&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=955&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=955",
+  "gardens": [
+   {
+    "code": "C03",
+    "god": "포세이돈",
+    "listNo": "955",
+    "lineage": "CL"
+   }
+  ]
+ },
+ {
+  "id": "v1026",
+  "name": "라위니아(Lawinia)",
+  "nameKo": "라위니아",
+  "nameEn": "Lawinia",
+  "lineage": "CL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "CL"
+  ],
+  "colorRaw": "코럴 핑크색",
+  "colorRaws": [
+   "코럴 핑크색"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "독일",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1026&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1026&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1026",
+  "gardens": [
+   {
+    "code": "C12",
+    "god": "아프로디테",
+    "listNo": "1026",
+    "lineage": "CL"
+   }
+  ]
+ },
+ {
+  "id": "v966",
+  "name": "란도라(Landora)",
+  "nameKo": "란도라",
+  "nameEn": "Landora",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "선명한 황색",
+  "colorRaws": [
+   "선명한 황색"
+  ],
+  "colorGroup": "노랑",
+  "colorGroupConflict": false,
+  "country": "독일",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1086&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1086&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1086",
+  "gardens": [
+   {
+    "code": "C03",
+    "god": "포세이돈",
+    "listNo": "1086",
+    "lineage": "HT"
+   },
+   {
+    "code": "C04",
+    "god": "데메테르",
+    "listNo": "966",
+    "lineage": "HT"
+   },
+   {
+    "code": "C07",
+    "god": "아폴론",
+    "listNo": "1123",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1008",
+  "name": "람피온(Lampion)",
+  "nameKo": "람피온",
+  "nameEn": "Lampion",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "적홍색",
+  "colorRaws": [
+   "적홍색"
+  ],
+  "colorGroup": "빨강",
+  "colorGroupConflict": false,
+  "country": "독일",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1008&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1008&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1008",
+  "gardens": [
+   {
+    "code": "C02",
+    "god": "헤라",
+    "listNo": "1008",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v1064",
+  "name": "러브(Love)",
+  "nameKo": "러브",
+  "nameEn": "Love",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "겉면적색,뒷면백색",
+  "colorRaws": [
+   "겉면적색,뒷면백색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "미국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1064&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1064&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1064",
+  "gardens": [
+   {
+    "code": "C03",
+    "god": "포세이돈",
+    "listNo": "1064",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1090",
+  "name": "러블리 메이앙(Lovely Meilland)",
+  "nameKo": "러블리 메이앙",
+  "nameEn": "Lovely Meilland",
+  "lineage": "LA",
+  "lineageStatus": "ok",
+  "lineages": [
+   "LA"
+  ],
+  "colorRaw": "파스텔 핑크",
+  "colorRaws": [
+   "파스텔 핑크"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1100&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1100&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1100",
+  "gardens": [
+   {
+    "code": "C10",
+    "god": "디오니소스",
+    "listNo": "1100",
+    "lineage": "LA"
+   },
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "1090",
+    "lineage": "LA"
+   }
+  ]
+ },
+ {
+  "id": "v993",
+  "name": "러블리훼어리(Lovely Fairy)",
+  "nameKo": "러블리훼어리",
+  "nameEn": "Lovely Fairy",
+  "lineage": "LA",
+  "lineageStatus": "ok",
+  "lineages": [
+   "LA"
+  ],
+  "colorRaw": "진한 핑크",
+  "colorRaws": [
+   "진한 핑크"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "네덜란드",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=993&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=993&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=993",
+  "gardens": [
+   {
+    "code": "C01",
+    "god": "제우스",
+    "listNo": "993",
+    "lineage": "LA"
+   }
+  ]
+ },
+ {
+  "id": "v1105",
+  "name": "레드 메이딜란드(Red Meidiland)",
+  "nameKo": "레드 메이딜란드",
+  "nameEn": "Red Meidiland",
+  "lineage": "LA",
+  "lineageStatus": "ok",
+  "lineages": [
+   "LA"
+  ],
+  "colorRaw": "적색",
+  "colorRaws": [
+   "적색"
+  ],
+  "colorGroup": "빨강",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1105&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1105&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1105",
+  "gardens": [
+   {
+    "code": "C07",
+    "god": "아폴론",
+    "listNo": "1105",
+    "lineage": "LA"
+   }
+  ]
+ },
+ {
+  "id": "v1083",
+  "name": "레드비즈(Red Beads)",
+  "nameKo": "레드비즈",
+  "nameEn": "Red Beads",
+  "lineage": "LA",
+  "lineageStatus": "ok",
+  "lineages": [
+   "LA"
+  ],
+  "colorRaw": "적색",
+  "colorRaws": [
+   "적색"
+  ],
+  "colorGroup": "빨강",
+  "colorGroupConflict": false,
+  "country": "한국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1083&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1083&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1083",
+  "gardens": [
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "1083",
+    "lineage": "LA"
+   }
+  ]
+ },
+ {
+  "id": "v957",
+  "name": "레드에덴(Red Eden)",
+  "nameKo": "레드에덴",
+  "nameEn": "Red Eden",
+  "lineage": "CL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "CL"
+  ],
+  "colorRaw": "적색",
+  "colorRaws": [
+   "적색"
+  ],
+  "colorGroup": "빨강",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=957&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=957&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=957",
+  "gardens": [
+   {
+    "code": "C04",
+    "god": "데메테르",
+    "listNo": "957",
+    "lineage": "CL"
+   }
+  ]
+ },
+ {
+  "id": "v1079",
+  "name": "레드팜(Red Palm)",
+  "nameKo": "레드팜",
+  "nameEn": "Red Palm",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "밝은적색",
+  "colorRaws": [
+   "밝은적색"
+  ],
+  "colorGroup": "빨강",
+  "colorGroupConflict": false,
+  "country": "한국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1079&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1079&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1079",
+  "gardens": [
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "1079",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1024",
+  "name": "레오나르도 다빈치(Leonardo da Vinci)",
+  "nameKo": "레오나르도 다빈치",
+  "nameEn": "Leonardo da Vinci",
+  "lineage": "CL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "CL"
+  ],
+  "colorRaw": "짙은 로즈핑크",
+  "colorRaws": [
+   "짙은 로즈 핑크",
+   "짙은 로즈핑크"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1098&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1098&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1098",
+  "gardens": [
+   {
+    "code": "C10",
+    "god": "디오니소스",
+    "listNo": "1098",
+    "lineage": "CL"
+   },
+   {
+    "code": "C12",
+    "god": "아프로디테",
+    "listNo": "1024",
+    "lineage": "CL"
+   }
+  ]
+ },
+ {
+  "id": "v961",
+  "name": "레이시 레이디(Racy Lady)",
+  "nameKo": "레이시 레이디",
+  "nameEn": "Racy Lady",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "크림색, 백색",
+  "colorRaws": [
+   "크림색, 백색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "영국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=961&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=961&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=961",
+  "gardens": [
+   {
+    "code": "C04",
+    "god": "데메테르",
+    "listNo": "961",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v960",
+  "name": "로라(Laura)",
+  "nameKo": "로라",
+  "nameEn": "Laura",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "주황,크림황의 양색",
+  "colorRaws": [
+   "주황,크림황의 양색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=960&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=960&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=960",
+  "gardens": [
+   {
+    "code": "C04",
+    "god": "데메테르",
+    "listNo": "960",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v933",
+  "name": "로망(Roman)",
+  "nameKo": "로망",
+  "nameEn": "Roman",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "붉은핑크의 벽돌색",
+  "colorRaws": [
+   "붉은핑크의 벽돌색"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "일본",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=933&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=933&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=933",
+  "gardens": [
+   {
+    "code": "C10",
+    "god": "디오니소스",
+    "listNo": "933",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v1097",
+  "name": "로얄 보니카(Royal Bonica)",
+  "nameKo": "로얄 보니카",
+  "nameEn": "Royal Bonica",
+  "lineage": "LA",
+  "lineageStatus": "ok",
+  "lineages": [
+   "LA"
+  ],
+  "colorRaw": "진분홍",
+  "colorRaws": [
+   "진분홍"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1097&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1097&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1097",
+  "gardens": [
+   {
+    "code": "C10",
+    "god": "디오니소스",
+    "listNo": "1097",
+    "lineage": "LA"
+   }
+  ]
+ },
+ {
+  "id": "v983",
+  "name": "로얄 프린세스(Royal Princess)",
+  "nameKo": "로얄 프린세스",
+  "nameEn": "Royal Princess",
+  "lineage": "AT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "AT"
+  ],
+  "colorRaw": "크림 백색",
+  "colorRaws": [
+   "크림 백색"
+  ],
+  "colorGroup": "흰색",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=983&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=983&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=983",
+  "gardens": [
+   {
+    "code": "C05",
+    "god": "아레스",
+    "listNo": "983",
+    "lineage": "AT"
+   }
+  ]
+ },
+ {
+  "id": "v936",
+  "name": "루루(Ruru)",
+  "nameKo": "루루",
+  "nameEn": "Ruru",
+  "lineage": "AT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "AT"
+  ],
+  "colorRaw": "코럴 핑크",
+  "colorRaws": [
+   "코럴 핑크"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "일본",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=936&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=936&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=936",
+  "gardens": [
+   {
+    "code": "C10",
+    "god": "디오니소스",
+    "listNo": "936",
+    "lineage": "AT"
+   }
+  ]
+ },
+ {
+  "id": "v1044",
+  "name": "루이스 드 퓨네(Louis de Funes)",
+  "nameKo": "루이스 드 퓨네",
+  "nameEn": "Louis de Funes",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "등색",
+  "colorRaws": [
+   "등색"
+  ],
+  "colorGroup": "주황",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1044&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1044&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1044",
+  "gardens": [
+   {
+    "code": "C08",
+    "god": "아르테미스",
+    "listNo": "1044",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v984",
+  "name": "루지로얄(Rouge Royale)",
+  "nameKo": "루지로얄",
+  "nameEn": "Rouge Royale",
+  "lineage": "AT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "AT"
+  ],
+  "colorRaw": "크림 레드",
+  "colorRaws": [
+   "크림 레드"
+  ],
+  "colorGroup": "빨강",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=984&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=984&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=984",
+  "gardens": [
+   {
+    "code": "C05",
+    "god": "아레스",
+    "listNo": "984",
+    "lineage": "AT"
+   }
+  ]
+ },
+ {
+  "id": "v951",
+  "name": "리우 삼바(Rio Samba)",
+  "nameKo": "리우 삼바",
+  "nameEn": "Rio Samba",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "오렌지",
+  "colorRaws": [
+   "오렌지"
+  ],
+  "colorGroup": "주황",
+  "colorGroupConflict": false,
+  "country": "미국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=951&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=951&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=951",
+  "gardens": [
+   {
+    "code": "C07",
+    "god": "아폴론",
+    "listNo": "951",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1118",
+  "name": "린(Rin)",
+  "nameKo": "린",
+  "nameEn": "Rin",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "복숭아색",
+  "colorRaws": [
+   "복숭아색"
+  ],
+  "colorGroup": "주황",
+  "colorGroupConflict": false,
+  "country": "일본",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1118&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1118&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1118",
+  "gardens": [
+   {
+    "code": "C09",
+    "god": "아테나",
+    "listNo": "1118",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v942",
+  "name": "마갈리(Magali)",
+  "nameKo": "마갈리",
+  "nameEn": "Magali",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "코럴 핑크",
+  "colorRaws": [
+   "코럴 핑크"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=942&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=942&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=942",
+  "gardens": [
+   {
+    "code": "C10",
+    "god": "디오니소스",
+    "listNo": "942",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v1043",
+  "name": "마노우 메이앙(Manou Meilland)",
+  "nameKo": "마노우 메이앙",
+  "nameEn": "Manou Meilland",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "짙은 로즈",
+  "colorRaws": [
+   "짙은 로즈"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1043&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1043&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1043",
+  "gardens": [
+   {
+    "code": "C08",
+    "god": "아르테미스",
+    "listNo": "1043",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1096",
+  "name": "마리아 테레지아(Maria Theresia)",
+  "nameKo": "마리아 테레지아",
+  "nameEn": "Maria Theresia",
+  "lineage": "AT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "AT"
+  ],
+  "colorRaw": "연분홍",
+  "colorRaws": [
+   "연분홍"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "독일",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1096&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1096&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1096",
+  "gardens": [
+   {
+    "code": "C10",
+    "god": "디오니소스",
+    "listNo": "1096",
+    "lineage": "AT"
+   }
+  ]
+ },
+ {
+  "id": "v972",
+  "name": "마리아칼라스(Maria Callas)",
+  "nameKo": "마리아칼라스",
+  "nameEn": "Maria Callas",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "로즈핑크",
+  "colorRaws": [
+   "로즈핑크"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=972&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=972&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=972",
+  "gardens": [
+   {
+    "code": "C04",
+    "god": "데메테르",
+    "listNo": "972",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v937",
+  "name": "마이다스 터치(Midas Touch)",
+  "nameKo": "마이다스 터치",
+  "nameEn": "Midas Touch",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "황색",
+  "colorRaws": [
+   "황색"
+  ],
+  "colorGroup": "노랑",
+  "colorGroupConflict": false,
+  "country": "미국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=937&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=937&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=937",
+  "gardens": [
+   {
+    "code": "C06",
+    "god": "헤파이토스",
+    "listNo": "937",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v941",
+  "name": "마틸다(Matilda)",
+  "nameKo": "마틸다",
+  "nameEn": "Matilda",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "크림색, 옅은 복숭아색",
+  "colorRaws": [
+   "크림색, 옅은 복숭아색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=941&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=941&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=941",
+  "gardens": [
+   {
+    "code": "C10",
+    "god": "디오니소스",
+    "listNo": "941",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v1051",
+  "name": "만남 : Rendezvous",
+  "nameKo": "만남",
+  "nameEn": "Rendezvous",
+  "lineage": null,
+  "lineageStatus": "missing",
+  "lineages": [],
+  "colorRaw": "분홍",
+  "colorRaws": [
+   "분홍"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "한국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1051&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1051&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1051",
+  "gardens": [
+   {
+    "code": "C12",
+    "god": "아프로디테",
+    "listNo": "1051",
+    "lineage": null
+   }
+  ]
+ },
+ {
+  "id": "v1065",
+  "name": "만요(Manyo)",
+  "nameKo": "만요",
+  "nameEn": "Manyo",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "짙은 살구색, 오렌지색",
+  "colorRaws": [
+   "짙은 살구색, 오렌지색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "일본",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1065&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1065&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1065",
+  "gardens": [
+   {
+    "code": "C08",
+    "god": "아르테미스",
+    "listNo": "1065",
+    "lineage": "FL"
+   },
+   {
+    "code": "C10",
+    "god": "디오니소스",
+    "listNo": "1066",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v940",
+  "name": "맛쯔리(Matsuri)",
+  "nameKo": "맛쯔리",
+  "nameEn": "Matsuri",
+  "lineage": "CL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "CL"
+  ],
+  "colorRaw": "황색과 적색",
+  "colorRaws": [
+   "황색과 적색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "일본",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=940&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=940&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=940",
+  "gardens": [
+   {
+    "code": "C03",
+    "god": "포세이돈",
+    "listNo": "940",
+    "lineage": "CL"
+   }
+  ]
+ },
+ {
+  "id": "v1078",
+  "name": "메리데이(Merry Day)",
+  "nameKo": "메리데이",
+  "nameEn": "Merry Day",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "연분홍색",
+  "colorRaws": [
+   "연분홍색"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "한국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1078&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1078&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1078",
+  "gardens": [
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "1078",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v939",
+  "name": "몽파르나스(Montparnasse)",
+  "nameKo": "몽파르나스",
+  "nameEn": "Montparnasse",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "산호색",
+  "colorRaws": [
+   "산호색"
+  ],
+  "colorGroup": "주황",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=939&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=939&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=939",
+  "gardens": [
+   {
+    "code": "C06",
+    "god": "헤파이토스",
+    "listNo": "939",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1089",
+  "name": "미라토(Mirato)",
+  "nameKo": "미라토",
+  "nameEn": "Mirato",
+  "lineage": "LA",
+  "lineageStatus": "ok",
+  "lineages": [
+   "LA"
+  ],
+  "colorRaw": "복숭아색",
+  "colorRaws": [
+   "복숭아색"
+  ],
+  "colorGroup": "주황",
+  "colorGroupConflict": false,
+  "country": "독일",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1089&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1089&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1089",
+  "gardens": [
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "1089",
+    "lineage": "LA"
+   }
+  ]
+ },
+ {
+  "id": "v929",
+  "name": "미리내 골드(Mirinae Gold)",
+  "nameKo": "미리내 골드",
+  "nameEn": "Mirinae Gold",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "황색 빛을 띤 백색",
+  "colorRaws": [
+   "황색 빛을 띤 백색"
+  ],
+  "colorGroup": "흰색",
+  "colorGroupConflict": false,
+  "country": "한국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=929&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=929&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=929",
+  "gardens": [
+   {
+    "code": "C06",
+    "god": "헤파이토스",
+    "listNo": "929",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v963",
+  "name": "바닐라 퍼퓸(Vanilla Perfume)",
+  "nameKo": "바닐라 퍼퓸",
+  "nameEn": "Vanilla Perfume",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "크림 베이지",
+  "colorRaws": [
+   "크림 베이지"
+  ],
+  "colorGroup": "흰색",
+  "colorGroupConflict": false,
+  "country": "미국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=963&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=963&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=963",
+  "gardens": [
+   {
+    "code": "C04",
+    "god": "데메테르",
+    "listNo": "963",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v977",
+  "name": "베이비 로만티카(Baby Romantica)",
+  "nameKo": "베이비 로만티카",
+  "nameEn": "Baby Romantica",
+  "lineage": "AT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "AT"
+  ],
+  "colorRaw": "오렌지 핑크",
+  "colorRaws": [
+   "오렌지 핑크"
+  ],
+  "colorGroup": "주황",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=977&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=977&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=977",
+  "gardens": [
+   {
+    "code": "C05",
+    "god": "아레스",
+    "listNo": "977",
+    "lineage": "AT"
+   }
+  ]
+ },
+ {
+  "id": "v1035",
+  "name": "베테랑스 오너(Veterans‘ Honor)",
+  "nameKo": "베테랑스 오너",
+  "nameEn": "Veterans‘ Honor",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "깊이 있는 적색",
+  "colorRaws": [
+   "깊이 있는 적색"
+  ],
+  "colorGroup": "빨강",
+  "colorGroupConflict": false,
+  "country": "미국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1035&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1035&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1035",
+  "gardens": [
+   {
+    "code": "C07",
+    "god": "아폴론",
+    "listNo": "1035",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v964",
+  "name": "벨라 아로마(Bella'roma)",
+  "nameKo": "벨라 아로마",
+  "nameEn": "Bella'roma",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "담황, 도홍색",
+  "colorRaws": [
+   "담황, 도홍색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "미국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=964&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=964&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=964",
+  "gardens": [
+   {
+    "code": "C04",
+    "god": "데메테르",
+    "listNo": "964",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1068",
+  "name": "블랙 바카라(Black Baccara)",
+  "nameKo": "블랙 바카라",
+  "nameEn": "Black Baccara",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "흑적색",
+  "colorRaws": [
+   "흑적색"
+  ],
+  "colorGroup": "빨강",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1068&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1068&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1068",
+  "gardens": [
+   {
+    "code": "C07",
+    "god": "아폴론",
+    "listNo": "1068",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v954",
+  "name": "블루 라이트(Blue Light)",
+  "nameKo": "블루 라이트",
+  "nameEn": "Blue Light",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "보라색",
+  "colorRaws": [
+   "보라색"
+  ],
+  "colorGroup": "보라",
+  "colorGroupConflict": false,
+  "country": "일본",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=954&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=954&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=954",
+  "gardens": [
+   {
+    "code": "C03",
+    "god": "포세이돈",
+    "listNo": "954",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1084",
+  "name": "블루밍 핑크(Blooming Pink)",
+  "nameKo": "블루밍 핑크",
+  "nameEn": "Blooming Pink",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "분홍색",
+  "colorRaws": [
+   "분홍색"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "한국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1084&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1084&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1084",
+  "gardens": [
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "1084",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v985",
+  "name": "쁘띠 트리아농(Petit Trianon)",
+  "nameKo": "쁘띠 트리아농",
+  "nameEn": "Petit Trianon",
+  "lineage": "AT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "AT"
+  ],
+  "colorRaw": "밝은 핑크",
+  "colorRaws": [
+   "밝은 핑크"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=985&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=985&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=985",
+  "gardens": [
+   {
+    "code": "C05",
+    "god": "아레스",
+    "listNo": "985",
+    "lineage": "AT"
+   }
+  ]
+ },
+ {
+  "id": "v1117",
+  "name": "사이운(Saiun)",
+  "nameKo": "사이운",
+  "nameEn": "Saiun",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "황색, 복숭아색",
+  "colorRaws": [
+   "황색, 복숭아색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "일본",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1117&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1117&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1117",
+  "gardens": [
+   {
+    "code": "C09",
+    "god": "아테나",
+    "listNo": "1117",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1128",
+  "name": "사티나(Satina)",
+  "nameKo": "사티나",
+  "nameEn": "Satina",
+  "lineage": "LA",
+  "lineageStatus": "ok",
+  "lineages": [
+   "LA"
+  ],
+  "colorRaw": "핑크",
+  "colorRaws": [
+   "핑크"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "독일",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1128&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1128&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1128",
+  "gardens": [
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "1128",
+    "lineage": "LA"
+   }
+  ]
+ },
+ {
+  "id": "v926",
+  "name": "섬머 레이디(Summer Lady)",
+  "nameKo": "섬머 레이디",
+  "nameEn": "Summer Lady",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "옅은 핑크",
+  "colorRaws": [
+   "옅은 핑크"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "독일",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=926&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=926&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=926",
+  "gardens": [
+   {
+    "code": "C06",
+    "god": "헤파이토스",
+    "listNo": "926",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1028",
+  "name": "슈퍼 엑셀사(Super Excelsa)",
+  "nameKo": "슈퍼 엑셀사",
+  "nameEn": "Super Excelsa",
+  "lineage": "CL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "CL"
+  ],
+  "colorRaw": "핑크색",
+  "colorRaws": [
+   "핑크색"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "독일",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1028&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1028&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1028",
+  "gardens": [
+   {
+    "code": "C06",
+    "god": "헤파이토스",
+    "listNo": "1028",
+    "lineage": "CL"
+   },
+   {
+    "code": "C09",
+    "god": "아테나",
+    "listNo": "1071",
+    "lineage": "CL"
+   }
+  ]
+ },
+ {
+  "id": "v1006",
+  "name": "슈퍼도로시(Super Dorothy)",
+  "nameKo": "슈퍼도로시",
+  "nameEn": "Super Dorothy",
+  "lineage": "CL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "CL"
+  ],
+  "colorRaw": "분홍색",
+  "colorRaws": [
+   "분홍색"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "독일",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1006&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1006&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1006",
+  "gardens": [
+   {
+    "code": "C02",
+    "god": "헤라",
+    "listNo": "1006",
+    "lineage": "CL"
+   }
+  ]
+ },
+ {
+  "id": "v1101",
+  "name": "스노우 콘(Snow cone)",
+  "nameKo": "스노우 콘",
+  "nameEn": "Snow cone",
+  "lineage": "LA",
+  "lineageStatus": "ok",
+  "lineages": [
+   "LA"
+  ],
+  "colorRaw": "백색",
+  "colorRaws": [
+   "백색"
+  ],
+  "colorGroup": "흰색",
+  "colorGroupConflict": false,
+  "country": "미국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1101&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1101&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1101",
+  "gardens": [
+   {
+    "code": "C10",
+    "god": "디오니소스",
+    "listNo": "1101",
+    "lineage": "LA"
+   }
+  ]
+ },
+ {
+  "id": "v965",
+  "name": "스위트 멜리나(Sweet Melina)",
+  "nameKo": "스위트 멜리나",
+  "nameEn": "Sweet Melina",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "로즈핑크, 백색",
+  "colorRaws": [
+   "로즈핑크, 백색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "독일",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=965&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=965&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=965",
+  "gardens": [
+   {
+    "code": "C04",
+    "god": "데메테르",
+    "listNo": "965",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1073",
+  "name": "스파이스트와이스(Spice Twice)",
+  "nameKo": "스파이스트와이스",
+  "nameEn": "Spice Twice",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "코럴 핑크, 뒷면 약간의 크림색",
+  "colorRaws": [
+   "코럴 핑크, 뒷면 약간의 크림색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "미국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1073&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1073&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1073",
+  "gardens": [
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "1073",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1074",
+  "name": "시노부레도(Shinoburedo)",
+  "nameKo": "시노부레도",
+  "nameEn": "Shinoburedo",
+  "lineage": "AT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "AT"
+  ],
+  "colorRaw": "자청색",
+  "colorRaws": [
+   "자청색"
+  ],
+  "colorGroup": "보라",
+  "colorGroupConflict": false,
+  "country": "일본",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1074&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1074&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1074",
+  "gardens": [
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "1074",
+    "lineage": "AT"
+   }
+  ]
+ },
+ {
+  "id": "v1093",
+  "name": "시에스타(Siesta)",
+  "nameKo": "시에스타",
+  "nameEn": "Siesta",
+  "lineage": "LA",
+  "lineageStatus": "ok",
+  "lineages": [
+   "LA"
+  ],
+  "colorRaw": "핑크, 중심은 점차 백색",
+  "colorRaws": [
+   "핑크, 중심은 점차 백색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1093&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1093&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1093",
+  "gardens": [
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "1093",
+    "lineage": "LA"
+   }
+  ]
+ },
+ {
+  "id": "v1056",
+  "name": "심파시(Sympathie)",
+  "nameKo": "심파시",
+  "nameEn": "Sympathie",
+  "lineage": "CL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "CL"
+  ],
+  "colorRaw": "홍색",
+  "colorRaws": [
+   "홍색"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "독일",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1113&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1113&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1113",
+  "gardens": [
+   {
+    "code": "C09",
+    "god": "아테나",
+    "listNo": "1113",
+    "lineage": "CL"
+   },
+   {
+    "code": "C10",
+    "god": "디오니소스",
+    "listNo": "1056",
+    "lineage": "CL"
+   }
+  ]
+ },
+ {
+  "id": "v1061",
+  "name": "아리아(雅利娥) : Aria",
+  "nameKo": "아리아",
+  "nameEn": "Aria",
+  "lineage": null,
+  "lineageStatus": "missing",
+  "lineages": [],
+  "colorRaw": "노랑",
+  "colorRaws": [
+   "노랑"
+  ],
+  "colorGroup": "노랑",
+  "colorGroupConflict": false,
+  "country": "한국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1061&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1061&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1061",
+  "gardens": [
+   {
+    "code": "C12",
+    "god": "아프로디테",
+    "listNo": "1061",
+    "lineage": null
+   }
+  ]
+ },
+ {
+  "id": "v1022",
+  "name": "아메리카(America)",
+  "nameKo": "아메리카",
+  "nameEn": "America",
+  "lineage": "CL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "CL"
+  ],
+  "colorRaw": "새먼 핑크",
+  "colorRaws": [
+   "새먼 핑크"
+  ],
+  "colorGroup": "주황",
+  "colorGroupConflict": false,
+  "country": "미국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1022&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1022&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1022",
+  "gardens": [
+   {
+    "code": "C06",
+    "god": "헤파이토스",
+    "listNo": "1022",
+    "lineage": "CL"
+   }
+  ]
+ },
+ {
+  "id": "v980",
+  "name": "아스트리드 그라핀 폰 하덴베르그(Astrid Grafin von hardenberg)",
+  "nameKo": "아스트리드 그라핀 폰 하덴베르그",
+  "nameEn": "Astrid Grafin von hardenberg",
+  "lineage": "AT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "AT"
+  ],
+  "colorRaw": "적자색",
+  "colorRaws": [
+   "적자색"
+  ],
+  "colorGroup": "빨강",
+  "colorGroupConflict": false,
+  "country": "독일",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=980&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=980&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=980",
+  "gardens": [
+   {
+    "code": "C05",
+    "god": "아레스",
+    "listNo": "980",
+    "lineage": "AT"
+   }
+  ]
+ },
+ {
+  "id": "v994",
+  "name": "아스피린로즈(Aspirin Rose)",
+  "nameKo": "아스피린로즈",
+  "nameEn": "Aspirin Rose",
+  "lineage": "LA",
+  "lineageStatus": "ok",
+  "lineages": [
+   "LA"
+  ],
+  "colorRaw": "옅은 복숭아색, 백색",
+  "colorRaws": [
+   "옅은 복숭아색, 백색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "독일",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=994&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=994&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=994",
+  "gardens": [
+   {
+    "code": "C01",
+    "god": "제우스",
+    "listNo": "994",
+    "lineage": "LA"
+   }
+  ]
+ },
+ {
+  "id": "v1077",
+  "name": "아이스 윙(Ice Wing)",
+  "nameKo": "아이스 윙",
+  "nameEn": "Ice Wing",
+  "lineage": "LA",
+  "lineageStatus": "ok",
+  "lineages": [
+   "LA"
+  ],
+  "colorRaw": "백색",
+  "colorRaws": [
+   "백색"
+  ],
+  "colorGroup": "흰색",
+  "colorGroupConflict": false,
+  "country": "한국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1077&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1077&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1077",
+  "gardens": [
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "1077",
+    "lineage": "LA"
+   }
+  ]
+ },
+ {
+  "id": "v1041",
+  "name": "아이스버그(Iceberg)",
+  "nameKo": "아이스버그",
+  "nameEn": "Iceberg",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "순백색",
+  "colorRaws": [
+   "순백색"
+  ],
+  "colorGroup": "흰색",
+  "colorGroupConflict": false,
+  "country": "독일",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1041&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1041&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1041",
+  "gardens": [
+   {
+    "code": "C08",
+    "god": "아르테미스",
+    "listNo": "1041",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v1095",
+  "name": "아크로폴리스 로만티카(Acropolis Romantica)",
+  "nameKo": "아크로폴리스 로만티카",
+  "nameEn": "Acropolis Romantica",
+  "lineage": "AT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "AT"
+  ],
+  "colorRaw": "밝은 복숭아색",
+  "colorRaws": [
+   "밝은 복숭아색"
+  ],
+  "colorGroup": "주황",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1095&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1095&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1095",
+  "gardens": [
+   {
+    "code": "C10",
+    "god": "디오니소스",
+    "listNo": "1095",
+    "lineage": "AT"
+   }
+  ]
+ },
+ {
+  "id": "v1013",
+  "name": "아톨 '99(Atoll '99)",
+  "nameKo": "아톨 '99",
+  "nameEn": "Atoll '99",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "황색",
+  "colorRaws": [
+   "황색"
+  ],
+  "colorGroup": "노랑",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1013&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1013&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1013",
+  "gardens": [
+   {
+    "code": "C03",
+    "god": "포세이돈",
+    "listNo": "1013",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v981",
+  "name": "아프로디테(Aphrodite)",
+  "nameKo": "아프로디테",
+  "nameEn": "Aphrodite",
+  "lineage": "AT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "AT"
+  ],
+  "colorRaw": "새먼핑크",
+  "colorRaws": [
+   "새먼핑크"
+  ],
+  "colorGroup": "주황",
+  "colorGroupConflict": false,
+  "country": "독일",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=981&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=981&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=981",
+  "gardens": [
+   {
+    "code": "C05",
+    "god": "아레스",
+    "listNo": "981",
+    "lineage": "AT"
+   }
+  ]
+ },
+ {
+  "id": "v1023",
+  "name": "안젤라(Angela)",
+  "nameKo": "안젤라",
+  "nameEn": "Angela",
+  "lineage": "CL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "CL"
+  ],
+  "colorRaw": "핑크색",
+  "colorRaws": [
+   "핑크색"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "독일",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1042&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1042&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1042",
+  "gardens": [
+   {
+    "code": "C08",
+    "god": "아르테미스",
+    "listNo": "1042",
+    "lineage": "CL"
+   },
+   {
+    "code": "C12",
+    "god": "아프로디테",
+    "listNo": "1023",
+    "lineage": "CL"
+   }
+  ]
+ },
+ {
+  "id": "v959",
+  "name": "알바 메이딜란드(Alba Meidiland)",
+  "nameKo": "알바 메이딜란드",
+  "nameEn": "Alba Meidiland",
+  "lineage": null,
+  "lineageStatus": "conflict",
+  "lineages": [
+   "CL",
+   "LA"
+  ],
+  "colorRaw": "백색",
+  "colorRaws": [
+   "백색"
+  ],
+  "colorGroup": "흰색",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1000&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1000&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1000",
+  "gardens": [
+   {
+    "code": "C01",
+    "god": "제우스",
+    "listNo": "1000",
+    "lineage": "LA"
+   },
+   {
+    "code": "C04",
+    "god": "데메테르",
+    "listNo": "959",
+    "lineage": "CL"
+   }
+  ]
+ },
+ {
+  "id": "v978",
+  "name": "앙드레 르 노틀(Andre le Notre)",
+  "nameKo": "앙드레 르 노틀",
+  "nameEn": "Andre le Notre",
+  "lineage": "AT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "AT"
+  ],
+  "colorRaw": "옅은 살구색",
+  "colorRaws": [
+   "옅은 살구색"
+  ],
+  "colorGroup": "주황",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=978&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=978&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=978",
+  "gardens": [
+   {
+    "code": "C05",
+    "god": "아레스",
+    "listNo": "978",
+    "lineage": "AT"
+   }
+  ]
+ },
+ {
+  "id": "v1002",
+  "name": "에버골드(Ever Gold)",
+  "nameKo": "에버골드",
+  "nameEn": "Ever Gold",
+  "lineage": "CL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "CL"
+  ],
+  "colorRaw": "노란색",
+  "colorRaws": [
+   "노란색",
+   "연노랑색"
+  ],
+  "colorGroup": "노랑",
+  "colorGroupConflict": false,
+  "country": "독일",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1002&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1002&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1002",
+  "gardens": [
+   {
+    "code": "C02",
+    "god": "헤라",
+    "listNo": "1002",
+    "lineage": "CL"
+   },
+   {
+    "code": "C09",
+    "god": "아테나",
+    "listNo": "1111",
+    "lineage": "CL"
+   }
+  ]
+ },
+ {
+  "id": "v1067",
+  "name": "에스메랄다(Esmeralda)",
+  "nameKo": "에스메랄다",
+  "nameEn": "Esmeralda",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "로즈핑크",
+  "colorRaws": [
+   "로즈핑크"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "독일",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1067&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1067&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1067",
+  "gardens": [
+   {
+    "code": "C04",
+    "god": "데메테르",
+    "listNo": "1067",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1085",
+  "name": "엔틱컬(Antique Curl)",
+  "nameKo": "엔틱컬",
+  "nameEn": "Antique Curl",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "연노랑, 분홍색",
+  "colorRaws": [
+   "연노랑, 분홍색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "한국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1085&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1085&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1085",
+  "gardens": [
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "1085",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1027",
+  "name": "엘르(Elle)",
+  "nameKo": "엘르",
+  "nameEn": "Elle",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "살구색, 중심은 짙은 핑크",
+  "colorRaws": [
+   "살구색, 중심은 짙은 핑크",
+   "살구색, 중심은짙은핑크"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1053&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1053&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1053",
+  "gardens": [
+   {
+    "code": "C03",
+    "god": "포세이돈",
+    "listNo": "1053",
+    "lineage": "HT"
+   },
+   {
+    "code": "C06",
+    "god": "헤파이토스",
+    "listNo": "1027",
+    "lineage": "HT"
+   },
+   {
+    "code": "C07",
+    "god": "아폴론",
+    "listNo": "1124",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1050",
+  "name": "열정(熱情) : Ardor",
+  "nameKo": "열정",
+  "nameEn": "Ardor",
+  "lineage": null,
+  "lineageStatus": "missing",
+  "lineages": [],
+  "colorRaw": "적색",
+  "colorRaws": [
+   "적색"
+  ],
+  "colorGroup": "빨강",
+  "colorGroupConflict": false,
+  "country": "한국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1050&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1050&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1050",
+  "gardens": [
+   {
+    "code": "C12",
+    "god": "아프로디테",
+    "listNo": "1050",
+    "lineage": null
+   }
+  ]
+ },
+ {
+  "id": "v928",
+  "name": "오귀스트 르느아르(Auguste Renoir)",
+  "nameKo": "오귀스트 르느아르",
+  "nameEn": "Auguste Renoir",
+  "lineage": "AT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "AT"
+  ],
+  "colorRaw": "짙은 핑크",
+  "colorRaws": [
+   "짙은 핑크"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=928&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=928&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=928",
+  "gardens": [
+   {
+    "code": "C06",
+    "god": "헤파이토스",
+    "listNo": "928",
+    "lineage": "AT"
+   }
+  ]
+ },
+ {
+  "id": "v1080",
+  "name": "오렌지 데이(Orange Day)",
+  "nameKo": "오렌지 데이",
+  "nameEn": "Orange Day",
+  "lineage": "LA",
+  "lineageStatus": "ok",
+  "lineages": [
+   "LA"
+  ],
+  "colorRaw": "주황색",
+  "colorRaws": [
+   "주황색"
+  ],
+  "colorGroup": "주황",
+  "colorGroupConflict": false,
+  "country": "한국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1080&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1080&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1080",
+  "gardens": [
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "1080",
+    "lineage": "LA"
+   }
+  ]
+ },
+ {
+  "id": "v970",
+  "name": "오렌지 메이안디나(Orange Meillandina)",
+  "nameKo": "오렌지 메이안디나",
+  "nameEn": "Orange Meillandina",
+  "lineage": "CL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "CL"
+  ],
+  "colorRaw": "주홍색",
+  "colorRaws": [
+   "선명한 주홍색",
+   "주홍색"
+  ],
+  "colorGroup": "빨강",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=998&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=998&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=998",
+  "gardens": [
+   {
+    "code": "C02",
+    "god": "헤라",
+    "listNo": "998",
+    "lineage": "CL"
+   },
+   {
+    "code": "C03",
+    "god": "포세이돈",
+    "listNo": "970",
+    "lineage": "CL"
+   }
+  ]
+ },
+ {
+  "id": "v1047",
+  "name": "오렌지 스플래쉬(Orange Splash)",
+  "nameKo": "오렌지 스플래쉬",
+  "nameEn": "Orange Splash",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "주황색, 백색",
+  "colorRaws": [
+   "주황색, 백색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "미국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1047&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1047&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1047",
+  "gardens": [
+   {
+    "code": "C08",
+    "god": "아르테미스",
+    "listNo": "1047",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v1082",
+  "name": "오렌지 캔들(Orange Candle)",
+  "nameKo": "오렌지 캔들",
+  "nameEn": "Orange Candle",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "연주홍색",
+  "colorRaws": [
+   "연주홍색"
+  ],
+  "colorGroup": "빨강",
+  "colorGroupConflict": false,
+  "country": "한국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1082&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1082&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1082",
+  "gardens": [
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "1082",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v962",
+  "name": "오클라호마(Oklahoma)",
+  "nameKo": "오클라호마",
+  "nameEn": "Oklahoma",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "자색을 띈 흑홍색",
+  "colorRaws": [
+   "자색을 띈 흑홍색"
+  ],
+  "colorGroup": "빨강",
+  "colorGroupConflict": false,
+  "country": "미국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=962&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=962&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=962",
+  "gardens": [
+   {
+    "code": "C04",
+    "god": "데메테르",
+    "listNo": "962",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v948",
+  "name": "와라베우타(Warabeuta)",
+  "nameKo": "와라베우타",
+  "nameEn": "Warabeuta",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "소프트 새먼핑크",
+  "colorRaws": [
+   "소프트 새먼핑크"
+  ],
+  "colorGroup": "주황",
+  "colorGroupConflict": false,
+  "country": "일본",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=948&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=948&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=948",
+  "gardens": [
+   {
+    "code": "C03",
+    "god": "포세이돈",
+    "listNo": "948",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v930",
+  "name": "와온(Waon)",
+  "nameKo": "와온",
+  "nameEn": "Waon",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "황색을 띤 크림색",
+  "colorRaws": [
+   "황색을 띤 크림색"
+  ],
+  "colorGroup": "흰색",
+  "colorGroupConflict": false,
+  "country": "일본",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=930&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=930&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=930",
+  "gardens": [
+   {
+    "code": "C10",
+    "god": "디오니소스",
+    "listNo": "930",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v979",
+  "name": "요한 슈트라우스(Johann Strauss)",
+  "nameKo": "요한 슈트라우스",
+  "nameEn": "Johann Strauss",
+  "lineage": "AT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "AT"
+  ],
+  "colorRaw": "소프트 핑크",
+  "colorRaws": [
+   "소프트 핑크"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=979&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=979&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=979",
+  "gardens": [
+   {
+    "code": "C05",
+    "god": "아레스",
+    "listNo": "979",
+    "lineage": "AT"
+   }
+  ]
+ },
+ {
+  "id": "v1025",
+  "name": "우아미(Wooami)",
+  "nameKo": "우아미",
+  "nameEn": "Wooami",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "분홍색",
+  "colorRaws": [
+   "분홍색"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "한국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1025&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1025&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1025",
+  "gardens": [
+   {
+    "code": "C06",
+    "god": "헤파이토스",
+    "listNo": "1025",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1087",
+  "name": "워터멜론 아이스(Watermelon Ice)",
+  "nameKo": "워터멜론 아이스",
+  "nameEn": "Watermelon Ice",
+  "lineage": "LA",
+  "lineageStatus": "ok",
+  "lineages": [
+   "LA"
+  ],
+  "colorRaw": "적자색, 중심이 백색",
+  "colorRaws": [
+   "적자색, 중심이 백색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "미국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1087&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1087&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1087",
+  "gardens": [
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "1087",
+    "lineage": "LA"
+   }
+  ]
+ },
+ {
+  "id": "v1076",
+  "name": "유메카(Yumeka)",
+  "nameKo": "유메카",
+  "nameEn": "Yumeka",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "분홍색",
+  "colorRaws": [
+   "분홍색"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "일본",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1076&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1076&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1076",
+  "gardens": [
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "1076",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v956",
+  "name": "잉그릿 바이불(Ingrid Weibull)",
+  "nameKo": "잉그릿 바이불",
+  "nameEn": "Ingrid Weibull",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "주홍색을 띤 밝은 적색",
+  "colorRaws": [
+   "주홍색을 띤 밝은 적색"
+  ],
+  "colorGroup": "빨강",
+  "colorGroupConflict": false,
+  "country": "독일",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=956&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=956&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=956",
+  "gardens": [
+   {
+    "code": "C03",
+    "god": "포세이돈",
+    "listNo": "956",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v1029",
+  "name": "자뎅 드 프랑스(Jardins de France)",
+  "nameKo": "자뎅 드 프랑스",
+  "nameEn": "Jardins de France",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "새먼핑크",
+  "colorRaws": [
+   "새먼 핑크",
+   "새먼핑크"
+  ],
+  "colorGroup": "주황",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1029&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1029&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1029",
+  "gardens": [
+   {
+    "code": "C02",
+    "god": "헤라",
+    "listNo": "1029",
+    "lineage": "FL"
+   },
+   {
+    "code": "C10",
+    "god": "디오니소스",
+    "listNo": "1103",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v969",
+  "name": "제미니(Gemini)",
+  "nameKo": "제미니",
+  "nameEn": "Gemini",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "흰 바탕에 코럴 핑크",
+  "colorRaws": [
+   "흰 바탕에 코럴 핑크"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "미국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=969&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=969&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=969",
+  "gardens": [
+   {
+    "code": "C04",
+    "god": "데메테르",
+    "listNo": "969",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v995",
+  "name": "조지베스트(George Best)",
+  "nameKo": "조지베스트",
+  "nameEn": "George Best",
+  "lineage": "LA",
+  "lineageStatus": "ok",
+  "lineages": [
+   "LA"
+  ],
+  "colorRaw": "레드 벨벳",
+  "colorRaws": [
+   "레드 벨벳"
+  ],
+  "colorGroup": "빨강",
+  "colorGroupConflict": false,
+  "country": "영국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=995&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=995&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=995",
+  "gardens": [
+   {
+    "code": "C01",
+    "god": "제우스",
+    "listNo": "995",
+    "lineage": "LA"
+   }
+  ]
+ },
+ {
+  "id": "v1063",
+  "name": "지나롤로브리지다(Gina Lollobrigida)",
+  "nameKo": "지나롤로브리지다",
+  "nameEn": "Gina Lollobrigida",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "황색",
+  "colorRaws": [
+   "황색"
+  ],
+  "colorGroup": "노랑",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1063&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1063&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1063",
+  "gardens": [
+   {
+    "code": "C03",
+    "god": "포세이돈",
+    "listNo": "1063",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1018",
+  "name": "진선미(Jinseonmi)",
+  "nameKo": "진선미",
+  "nameEn": "Jinseonmi",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "밝은 주황색",
+  "colorRaws": [
+   "밝은 주황색"
+  ],
+  "colorGroup": "주황",
+  "colorGroupConflict": false,
+  "country": "한국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1018&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1018&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1018",
+  "gardens": [
+   {
+    "code": "C06",
+    "god": "헤파이토스",
+    "listNo": "1018",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1115",
+  "name": "차이코프스키(Tchaikovski)",
+  "nameKo": "차이코프스키",
+  "nameEn": "Tchaikovski",
+  "lineage": "AT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "AT"
+  ],
+  "colorRaw": "크림색, 중심은 황색",
+  "colorRaws": [
+   "크림색, 중심은 황색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1115&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1115&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1115",
+  "gardens": [
+   {
+    "code": "C09",
+    "god": "아테나",
+    "listNo": "1115",
+    "lineage": "AT"
+   }
+  ]
+ },
+ {
+  "id": "v945",
+  "name": "찰스톤(Charleston)",
+  "nameKo": "찰스톤",
+  "nameEn": "Charleston",
+  "lineage": null,
+  "lineageStatus": "conflict",
+  "lineages": [
+   "CL",
+   "FL"
+  ],
+  "colorRaw": "황색, 적색",
+  "colorRaws": [
+   "황색, 적색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1110&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1110&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1110",
+  "gardens": [
+   {
+    "code": "C09",
+    "god": "아테나",
+    "listNo": "1110",
+    "lineage": "FL"
+   },
+   {
+    "code": "C10",
+    "god": "디오니소스",
+    "listNo": "1094",
+    "lineage": "CL"
+   },
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "945",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v950",
+  "name": "카구야히메(Kaguyahime)",
+  "nameKo": "카구야히메",
+  "nameEn": "Kaguyahime",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "선명한 황색",
+  "colorRaws": [
+   "선명한 황색"
+  ],
+  "colorGroup": "노랑",
+  "colorGroupConflict": false,
+  "country": "일본",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=950&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=950&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=950",
+  "gardens": [
+   {
+    "code": "C03",
+    "god": "포세이돈",
+    "listNo": "950",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v968",
+  "name": "카논(Kanon)",
+  "nameKo": "카논",
+  "nameEn": "Kanon",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "주황색, 새먼핑크",
+  "colorRaws": [
+   "주황색, 새먼핑크"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "일본",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=968&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=968&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=968",
+  "gardens": [
+   {
+    "code": "C04",
+    "god": "데메테르",
+    "listNo": "968",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1009",
+  "name": "카렌(Karen : 可憐)",
+  "nameKo": "카렌(Karen",
+  "nameEn": "可憐)",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "옅은 새먼핑크",
+  "colorRaws": [
+   "옅은 새먼핑크"
+  ],
+  "colorGroup": "주황",
+  "colorGroupConflict": false,
+  "country": "일본",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1009&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1009&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1009",
+  "gardens": [
+   {
+    "code": "C02",
+    "god": "헤라",
+    "listNo": "1009",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v974",
+  "name": "칵테일(Cocktail)",
+  "nameKo": "칵테일",
+  "nameEn": "Cocktail",
+  "lineage": "CL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "CL"
+  ],
+  "colorRaw": "적색으로 중심이 황색",
+  "colorRaws": [
+   "적색으로 중심이 황색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=974&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=974&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=974",
+  "gardens": [
+   {
+    "code": "C05",
+    "god": "아레스",
+    "listNo": "974",
+    "lineage": "CL"
+   }
+  ]
+ },
+ {
+  "id": "v967",
+  "name": "캐롤라인 드 모나코(Caroline de Monaco)",
+  "nameKo": "캐롤라인 드 모나코",
+  "nameEn": "Caroline de Monaco",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "옅은 크림 백색",
+  "colorRaws": [
+   "옅은 크림 백색"
+  ],
+  "colorGroup": "흰색",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=967&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=967&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=967",
+  "gardens": [
+   {
+    "code": "C04",
+    "god": "데메테르",
+    "listNo": "967",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v976",
+  "name": "캔들 라이트(Candle light)",
+  "nameKo": "캔들 라이트",
+  "nameEn": "Candle light",
+  "lineage": "AT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "AT"
+  ],
+  "colorRaw": "황색",
+  "colorRaws": [
+   "황색"
+  ],
+  "colorGroup": "노랑",
+  "colorGroupConflict": false,
+  "country": "독일",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=976&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=976&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=976",
+  "gardens": [
+   {
+    "code": "C05",
+    "god": "아레스",
+    "listNo": "976",
+    "lineage": "AT"
+   }
+  ]
+ },
+ {
+  "id": "v1091",
+  "name": "케어프리 원더(Carefree Wonder)",
+  "nameKo": "케어프리 원더",
+  "nameEn": "Carefree Wonder",
+  "lineage": "LA",
+  "lineageStatus": "ok",
+  "lineages": [
+   "LA"
+  ],
+  "colorRaw": "짙은 복숭아색",
+  "colorRaws": [
+   "짙은 복숭아색"
+  ],
+  "colorGroup": "주황",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1099&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1099&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1099",
+  "gardens": [
+   {
+    "code": "C10",
+    "god": "디오니소스",
+    "listNo": "1099",
+    "lineage": "LA"
+   },
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "1091",
+    "lineage": "LA"
+   }
+  ]
+ },
+ {
+  "id": "v1039",
+  "name": "코랄 메이딜란드(Coral Meidiland)",
+  "nameKo": "코랄 메이딜란드",
+  "nameEn": "Coral Meidiland",
+  "lineage": "LA",
+  "lineageStatus": "ok",
+  "lineages": [
+   "LA"
+  ],
+  "colorRaw": "밝은 주황색",
+  "colorRaws": [
+   "밝은 주황색"
+  ],
+  "colorGroup": "주황",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1039&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1039&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1039",
+  "gardens": [
+   {
+    "code": "C08",
+    "god": "아르테미스",
+    "listNo": "1039",
+    "lineage": "LA"
+   }
+  ]
+ },
+ {
+  "id": "v1003",
+  "name": "코사이(Kosai)",
+  "nameKo": "코사이",
+  "nameEn": "Kosai",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "홍색",
+  "colorRaws": [
+   "홍색"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "일본",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1003&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1003&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1003",
+  "gardens": [
+   {
+    "code": "C02",
+    "god": "헤라",
+    "listNo": "1003",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1005",
+  "name": "코토네(Kotone)",
+  "nameKo": "코토네",
+  "nameEn": "Kotone",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "살구색, 복숭아색",
+  "colorRaws": [
+   "살구색, 복숭아색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "일본",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1005&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1005&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1005",
+  "gardens": [
+   {
+    "code": "C02",
+    "god": "헤라",
+    "listNo": "1005",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v932",
+  "name": "코틸리온(Cotillion)",
+  "nameKo": "코틸리온",
+  "nameEn": "Cotillion",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "라벤더 핑크",
+  "colorRaws": [
+   "라벤더 핑크"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "미국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1040&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1040&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1040",
+  "gardens": [
+   {
+    "code": "C08",
+    "god": "아르테미스",
+    "listNo": "1040",
+    "lineage": "FL"
+   },
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "932",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v1045",
+  "name": "콘랏 헹켈(Konrad Henkel)",
+  "nameKo": "콘랏 헹켈",
+  "nameEn": "Konrad Henkel",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "진홍색",
+  "colorRaws": [
+   "진홍색"
+  ],
+  "colorGroup": "빨강",
+  "colorGroupConflict": false,
+  "country": "독일",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1045&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1045&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1045",
+  "gardens": [
+   {
+    "code": "C08",
+    "god": "아르테미스",
+    "listNo": "1045",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1125",
+  "name": "콘첼티노(Concertino)",
+  "nameKo": "콘첼티노",
+  "nameEn": "Concertino",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "루비 적색",
+  "colorRaws": [
+   "루비 적색"
+  ],
+  "colorGroup": "빨강",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1125&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1125&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1125",
+  "gardens": [
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "1125",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v947",
+  "name": "쿠레나이(Kurenai)",
+  "nameKo": "쿠레나이",
+  "nameEn": "Kurenai",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "붉은, 짙은 복숭아색",
+  "colorRaws": [
+   "붉은, 짙은 복숭아색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "일본",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=947&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=947&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=947",
+  "gardens": [
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "947",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v1059",
+  "name": "쿠로초(Kurocho)",
+  "nameKo": "쿠로초",
+  "nameEn": "Kurocho",
+  "lineage": "AT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "AT"
+  ],
+  "colorRaw": "검붉은색",
+  "colorRaws": [
+   "검붉은색"
+  ],
+  "colorGroup": "빨강",
+  "colorGroupConflict": false,
+  "country": "일본",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1059&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1059&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1059",
+  "gardens": [
+   {
+    "code": "C06",
+    "god": "헤파이토스",
+    "listNo": "1059",
+    "lineage": "AT"
+   }
+  ]
+ },
+ {
+  "id": "v931",
+  "name": "쿠로초(kurocho)",
+  "nameKo": "쿠로초",
+  "nameEn": "kurocho",
+  "lineage": "AT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "AT"
+  ],
+  "colorRaw": "검붉은색",
+  "colorRaws": [
+   "검붉은색"
+  ],
+  "colorGroup": "빨강",
+  "colorGroupConflict": false,
+  "country": "일본",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=931&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=931&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=931",
+  "gardens": [
+   {
+    "code": "C10",
+    "god": "디오니소스",
+    "listNo": "931",
+    "lineage": "AT"
+   }
+  ]
+ },
+ {
+  "id": "v1019",
+  "name": "큐피드 인 더 가든(Cupid in the Garden)",
+  "nameKo": "큐피드 인 더 가든",
+  "nameEn": "Cupid in the Garden",
+  "lineage": "CL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "CL"
+  ],
+  "colorRaw": "옅은 살구색, 백색",
+  "colorRaws": [
+   "옅은 살구색, 백색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "영국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1057&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1057&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1057",
+  "gardens": [
+   {
+    "code": "C04",
+    "god": "데메테르",
+    "listNo": "1057",
+    "lineage": "CL"
+   },
+   {
+    "code": "C05",
+    "god": "아레스",
+    "listNo": "1058",
+    "lineage": "CL"
+   },
+   {
+    "code": "C12",
+    "god": "아프로디테",
+    "listNo": "1019",
+    "lineage": "CL"
+   }
+  ]
+ },
+ {
+  "id": "v1088",
+  "name": "크리스탈훼어리(Crystal Fairy)",
+  "nameKo": "크리스탈훼어리",
+  "nameEn": "Crystal Fairy",
+  "lineage": "LA",
+  "lineageStatus": "ok",
+  "lineages": [
+   "LA"
+  ],
+  "colorRaw": "백색",
+  "colorRaws": [
+   "백색"
+  ],
+  "colorGroup": "흰색",
+  "colorGroupConflict": false,
+  "country": "네덜란드",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1088&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1088&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1088",
+  "gardens": [
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "1088",
+    "lineage": "LA"
+   }
+  ]
+ },
+ {
+  "id": "v1106",
+  "name": "크리스토프 콜롬브(Christophe Colomb)",
+  "nameKo": "크리스토프 콜롬브",
+  "nameEn": "Christophe Colomb",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "주황색",
+  "colorRaws": [
+   "주황색"
+  ],
+  "colorGroup": "주황",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1106&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1106&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1106",
+  "gardens": [
+   {
+    "code": "C07",
+    "god": "아폴론",
+    "listNo": "1106",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1075",
+  "name": "킨렌포(Kinrenpo)",
+  "nameKo": "킨렌포",
+  "nameEn": "Kinrenpo",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "황색",
+  "colorRaws": [
+   "황색"
+  ],
+  "colorGroup": "노랑",
+  "colorGroupConflict": false,
+  "country": "일본",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1075&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1075&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1075",
+  "gardens": [
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "1075",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v952",
+  "name": "타임리스'98(Timeless'98)",
+  "nameKo": "타임리스'98",
+  "nameEn": "Timeless'98",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "짙은 적색",
+  "colorRaws": [
+   "짙은 적색"
+  ],
+  "colorGroup": "빨강",
+  "colorGroupConflict": false,
+  "country": "미국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=952&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=952&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=952",
+  "gardens": [
+   {
+    "code": "C03",
+    "god": "포세이돈",
+    "listNo": "952",
+    "lineage": "HT"
+   },
+   {
+    "code": "C04",
+    "god": "데메테르",
+    "listNo": "971",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v949",
+  "name": "탄초(Tancho)",
+  "nameKo": "탄초",
+  "nameEn": "Tancho",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "백색, 적색",
+  "colorRaws": [
+   "백색, 적색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "일본",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=949&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=949&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=949",
+  "gardens": [
+   {
+    "code": "C03",
+    "god": "포세이돈",
+    "listNo": "949",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1037",
+  "name": "테라코타(Terracotta)",
+  "nameKo": "테라코타",
+  "nameEn": "Terracotta",
+  "lineage": "CL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "CL"
+  ],
+  "colorRaw": "벽돌색",
+  "colorRaws": [
+   "벽돌색"
+  ],
+  "colorGroup": "빨강",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1037&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1037&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1037",
+  "gardens": [
+   {
+    "code": "C08",
+    "god": "아르테미스",
+    "listNo": "1037",
+    "lineage": "CL"
+   },
+   {
+    "code": "C09",
+    "god": "아테나",
+    "listNo": "1112",
+    "lineage": "CL"
+   }
+  ]
+ },
+ {
+  "id": "v982",
+  "name": "툴루즈 로즈텍(Toulouse Lautrec)",
+  "nameKo": "툴루즈 로즈텍",
+  "nameEn": "Toulouse Lautrec",
+  "lineage": "AT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "AT"
+  ],
+  "colorRaw": "황색",
+  "colorRaws": [
+   "황색"
+  ],
+  "colorGroup": "노랑",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=982&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=982&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=982",
+  "gardens": [
+   {
+    "code": "C05",
+    "god": "아레스",
+    "listNo": "982",
+    "lineage": "AT"
+   }
+  ]
+ },
+ {
+  "id": "v1104",
+  "name": "티네케(Tineke)",
+  "nameKo": "티네케",
+  "nameEn": "Tineke",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "백색",
+  "colorRaws": [
+   "백색"
+  ],
+  "colorGroup": "흰색",
+  "colorGroupConflict": false,
+  "country": "네덜란드",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1104&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1104&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1104",
+  "gardens": [
+   {
+    "code": "C07",
+    "god": "아폴론",
+    "listNo": "1104",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1034",
+  "name": "파운틴 스퀘어(Fountain Square)",
+  "nameKo": "파운틴 스퀘어",
+  "nameEn": "Fountain Square",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "백색",
+  "colorRaws": [
+   "백색"
+  ],
+  "colorGroup": "흰색",
+  "colorGroupConflict": false,
+  "country": "미국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1034&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1034&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1034",
+  "gardens": [
+   {
+    "code": "C07",
+    "god": "아폴론",
+    "listNo": "1034",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1004",
+  "name": "패뷸러스(Fabulous)",
+  "nameKo": "패뷸러스",
+  "nameEn": "Fabulous",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "순백색",
+  "colorRaws": [
+   "순백색"
+  ],
+  "colorGroup": "흰색",
+  "colorGroupConflict": false,
+  "country": "미국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1004&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1004&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1004",
+  "gardens": [
+   {
+    "code": "C02",
+    "god": "헤라",
+    "listNo": "1004",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v1046",
+  "name": "퍼플 타이거(Purple Tiger)",
+  "nameKo": "퍼플 타이거",
+  "nameEn": "Purple Tiger",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "빛나는 적자색, 백색",
+  "colorRaws": [
+   "빛나는 적자색, 백색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "미국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1046&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1046&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1046",
+  "gardens": [
+   {
+    "code": "C08",
+    "god": "아르테미스",
+    "listNo": "1046",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v1049",
+  "name": "평화의 문(平和之門) : Peace Gate",
+  "nameKo": "평화의 문",
+  "nameEn": "Peace Gate",
+  "lineage": null,
+  "lineageStatus": "missing",
+  "lineages": [],
+  "colorRaw": "흰색, 연분홍",
+  "colorRaws": [
+   "흰색, 연분홍"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "한국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1049&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1049&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1049",
+  "gardens": [
+   {
+    "code": "C12",
+    "god": "아프로디테",
+    "listNo": "1049",
+    "lineage": null
+   }
+  ]
+ },
+ {
+  "id": "v1116",
+  "name": "폴 리카르드(Paul Ricard)",
+  "nameKo": "폴 리카르드",
+  "nameEn": "Paul Ricard",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "옅은 베이지",
+  "colorRaws": [
+   "옅은 베이지"
+  ],
+  "colorGroup": "흰색",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1116&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1116&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1116",
+  "gardens": [
+   {
+    "code": "C07",
+    "god": "아폴론",
+    "listNo": "1116",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v944",
+  "name": "퓨어 포이트리(Pure Poetry)",
+  "nameKo": "퓨어 포이트리",
+  "nameEn": "Pure Poetry",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "코럴 핑크",
+  "colorRaws": [
+   "코럴 핑크"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "미국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=944&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=944&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=944",
+  "gardens": [
+   {
+    "code": "C10",
+    "god": "디오니소스",
+    "listNo": "944",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v1072",
+  "name": "프라그란트 아프리코트(Fragrant Apricot)",
+  "nameKo": "프라그란트 아프리코트",
+  "nameEn": "Fragrant Apricot",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "살구색",
+  "colorRaws": [
+   "살구색"
+  ],
+  "colorGroup": "주황",
+  "colorGroupConflict": false,
+  "country": "미국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1072&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1072&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1072",
+  "gardens": [
+   {
+    "code": "C10",
+    "god": "디오니소스",
+    "listNo": "1072",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v953",
+  "name": "프루이트(Fruite)",
+  "nameKo": "프루이트",
+  "nameEn": "Fruite",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "주황색",
+  "colorRaws": [
+   "주황색"
+  ],
+  "colorGroup": "주황",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=953&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=953&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=953",
+  "gardens": [
+   {
+    "code": "C03",
+    "god": "포세이돈",
+    "listNo": "953",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v934",
+  "name": "프린세스 드 모나코(Princesse de Monaco)",
+  "nameKo": "프린세스 드 모나코",
+  "nameEn": "Princesse de Monaco",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "백색에 테두리 핑크",
+  "colorRaws": [
+   "백색에 테두리 핑크"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=934&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=934&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=934",
+  "gardens": [
+   {
+    "code": "C06",
+    "god": "헤파이토스",
+    "listNo": "934",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1108",
+  "name": "프린세스 아이코(Princess Aiko)",
+  "nameKo": "프린세스 아이코",
+  "nameEn": "Princess Aiko",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "복숭아색",
+  "colorRaws": [
+   "복숭아색"
+  ],
+  "colorGroup": "주황",
+  "colorGroupConflict": false,
+  "country": "일본",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1108&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1108&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1108",
+  "gardens": [
+   {
+    "code": "C09",
+    "god": "아테나",
+    "listNo": "1108",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v1036",
+  "name": "피스(Peace)",
+  "nameKo": "피스",
+  "nameEn": "Peace",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "테두리 분홍색, 안쪽황색",
+  "colorRaws": [
+   "테두리 분홍색, 안쪽황색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1036&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1036&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1036",
+  "gardens": [
+   {
+    "code": "C08",
+    "god": "아르테미스",
+    "listNo": "1036",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1120",
+  "name": "핑크 녹아웃(Pink Knock Out)",
+  "nameKo": "핑크 녹아웃",
+  "nameEn": "Pink Knock Out",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "핑크",
+  "colorRaws": [
+   "핑크"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1120&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1120&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1120",
+  "gardens": [
+   {
+    "code": "C09",
+    "god": "아테나",
+    "listNo": "1120",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v1130",
+  "name": "핑크 메이딜란드(Pink Meidiland)",
+  "nameKo": "핑크 메이딜란드",
+  "nameEn": "Pink Meidiland",
+  "lineage": "LA",
+  "lineageStatus": "ok",
+  "lineages": [
+   "LA"
+  ],
+  "colorRaw": "밝은 로즈핑크",
+  "colorRaws": [
+   "밝은 로즈핑크"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1130&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1130&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1130",
+  "gardens": [
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "1130",
+    "lineage": "LA"
+   }
+  ]
+ },
+ {
+  "id": "v973",
+  "name": "핑크 스와니(Pink Swany)",
+  "nameKo": "핑크 스와니",
+  "nameEn": "Pink Swany",
+  "lineage": "CL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "CL"
+  ],
+  "colorRaw": "로즈핑크",
+  "colorRaws": [
+   "로즈핑크"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=973&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=973&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=973",
+  "gardens": [
+   {
+    "code": "C05",
+    "god": "아레스",
+    "listNo": "973",
+    "lineage": "CL"
+   },
+   {
+    "code": "C09",
+    "god": "아테나",
+    "listNo": "1054",
+    "lineage": "CL"
+   }
+  ]
+ },
+ {
+  "id": "v1081",
+  "name": "핑크 스커트(Pink Skirt)",
+  "nameKo": "핑크 스커트",
+  "nameEn": "Pink Skirt",
+  "lineage": "LA",
+  "lineageStatus": "ok",
+  "lineages": [
+   "LA"
+  ],
+  "colorRaw": "분홍색",
+  "colorRaws": [
+   "분홍색"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "한국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1081&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1081&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1081",
+  "gardens": [
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "1081",
+    "lineage": "LA"
+   }
+  ]
+ },
+ {
+  "id": "v1069",
+  "name": "핑크 피스(Pink Peace)",
+  "nameKo": "핑크 피스",
+  "nameEn": "Pink Peace",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "진분홍색",
+  "colorRaws": [
+   "진분홍색"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "프랑스",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1069&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1069&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1069",
+  "gardens": [
+   {
+    "code": "C07",
+    "god": "아폴론",
+    "listNo": "1069",
+    "lineage": "HT"
+   },
+   {
+    "code": "C09",
+    "god": "아테나",
+    "listNo": "1107",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1017",
+  "name": "하나로(Hanaro)",
+  "nameKo": "하나로",
+  "nameEn": "Hanaro",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "적색, 백색",
+  "colorRaws": [
+   "적색, 백색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "한국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1017&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1017&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1017",
+  "gardens": [
+   {
+    "code": "C06",
+    "god": "헤파이토스",
+    "listNo": "1017",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v986",
+  "name": "한마음(Hanmaeum)",
+  "nameKo": "한마음",
+  "nameEn": "Hanmaeum",
+  "lineage": "HT",
+  "lineageStatus": "ok",
+  "lineages": [
+   "HT"
+  ],
+  "colorRaw": "적색, 백색",
+  "colorRaws": [
+   "적색, 백색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "한국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=986&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=986&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=986",
+  "gardens": [
+   {
+    "code": "C06",
+    "god": "헤파이토스",
+    "listNo": "986",
+    "lineage": "HT"
+   }
+  ]
+ },
+ {
+  "id": "v1001",
+  "name": "함부르크 휘닉스(Hamburg Phoenix)",
+  "nameKo": "함부르크 휘닉스",
+  "nameEn": "Hamburg Phoenix",
+  "lineage": "CL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "CL"
+  ],
+  "colorRaw": "붉은색",
+  "colorRaws": [
+   "붉은색"
+  ],
+  "colorGroup": "빨강",
+  "colorGroupConflict": false,
+  "country": "독일",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1001&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1001&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1001",
+  "gardens": [
+   {
+    "code": "C02",
+    "god": "헤라",
+    "listNo": "1001",
+    "lineage": "CL"
+   }
+  ]
+ },
+ {
+  "id": "v1010",
+  "name": "핫 파이어(Hot Fire)",
+  "nameKo": "핫 파이어",
+  "nameEn": "Hot Fire",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "주황색, 안쪽황색",
+  "colorRaws": [
+   "주황색, 안쪽황색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "네덜란드",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1010&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1010&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1010",
+  "gardens": [
+   {
+    "code": "C03",
+    "god": "포세이돈",
+    "listNo": "1010",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v1126",
+  "name": "호노카(Honoka)",
+  "nameKo": "호노카",
+  "nameEn": "Honoka",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "흰 바탕에 도홍색",
+  "colorRaws": [
+   "흰 바탕에 도홍색"
+  ],
+  "colorGroup": "복색",
+  "colorGroupConflict": false,
+  "country": "일본",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1126&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1126&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1126",
+  "gardens": [
+   {
+    "code": "C11",
+    "god": "헤르메스",
+    "listNo": "1126",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v1070",
+  "name": "화이트 매직(White Magic)",
+  "nameKo": "화이트 매직",
+  "nameEn": "White Magic",
+  "lineage": "FL",
+  "lineageStatus": "ok",
+  "lineages": [
+   "FL"
+  ],
+  "colorRaw": "순백색",
+  "colorRaws": [
+   "순백색"
+  ],
+  "colorGroup": "흰색",
+  "colorGroupConflict": false,
+  "country": "미국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1070&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1070&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1070",
+  "gardens": [
+   {
+    "code": "C09",
+    "god": "아테나",
+    "listNo": "1070",
+    "lineage": "FL"
+   }
+  ]
+ },
+ {
+  "id": "v1052",
+  "name": "환희(歡喜) : Delight",
+  "nameKo": "환희",
+  "nameEn": "Delight",
+  "lineage": null,
+  "lineageStatus": "missing",
+  "lineages": [],
+  "colorRaw": "노랑",
+  "colorRaws": [
+   "노랑"
+  ],
+  "colorGroup": "노랑",
+  "colorGroupConflict": false,
+  "country": "한국",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1052&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=1052&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=1052",
+  "gardens": [
+   {
+    "code": "C12",
+    "god": "아프로디테",
+    "listNo": "1052",
+    "lineage": null
+   }
+  ]
+ },
+ {
+  "id": "v992",
+  "name": "히나아라레(Hinaarare)",
+  "nameKo": "히나아라레",
+  "nameEn": "Hinaarare",
+  "lineage": "LA",
+  "lineageStatus": "ok",
+  "lineages": [
+   "LA"
+  ],
+  "colorRaw": "소프트 핑크",
+  "colorRaws": [
+   "소프트 핑크"
+  ],
+  "colorGroup": "분홍",
+  "colorGroupConflict": false,
+  "country": "일본",
+  "photo": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=992&seq=1&thumb_size=m",
+  "photoLarge": "https://www.ksponco.or.kr/olympicpark/galleryImgView.es?bid=0022&list_no=992&seq=1&thumb_size=b",
+  "detailUrl": "https://www.ksponco.or.kr/olympicpark/roseGalleryView?sid=a2&mid=a20403040100&bid=0022&tag=&b_list_cnt=&act=view&nPage=&list_no=992",
+  "gardens": [
+   {
+    "code": "C01",
+    "god": "제우스",
+    "listNo": "992",
+    "lineage": "LA"
+   }
+  ]
+ }
+]

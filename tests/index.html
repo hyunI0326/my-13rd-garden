@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>판정 로직 테스트</title>
+<style>
+  body { font: 15px/1.6 -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; margin: 24px; }
+  .ok { color: #1a7f37; } .fail { color: #c62828; } pre { margin: 0 0 0 2em; color: #c62828; }
+</style>
+</head>
+<body>
+<h1>판정 로직 테스트</h1>
+<div id="out">실행 중…</div>
+<script type="module">
+  import { results } from './harness.js';
+  import './logic.test.js';
+  const fail = results.filter((r) => !r.ok).length;
+  document.getElementById('out').innerHTML =
+    `<p id="summary" data-failed="${fail}"><b>${results.length - fail}/${results.length} 통과</b></p>` +
+    results.map((r) => `<div class="${r.ok ? 'ok' : 'fail'}">${r.ok ? '✓' : '✗'} ${r.name}</div>${r.ok ? '' : `<pre>${r.error}</pre>`}`).join('');
+</script>
+</body>
+</html>

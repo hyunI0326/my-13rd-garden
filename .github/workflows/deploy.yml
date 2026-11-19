@@ -1,0 +1,77 @@
+# 하루 한 번(새벽 3시) + main에 올릴 때:
+#   공사 화단 목록 수집 → 데이터 정제 → 테스트 → 바뀐 데이터 커밋 → GitHub Pages 배포
+# 저장소 Settings > Pages > Source를 "GitHub Actions"로 바꿔 두어야 한다.
+name: deploy
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 18 * * *'   # UTC 18:00 = 한국 03:00
+  workflow_dispatch:
+
+permissions:
+  contents: write   # 바뀐 데이터를 저장소에 다시 커밋
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+
+      # 실패해도 다음 단계로 간다 → 직전 데이터로 그대로 배포 (실패는 Actions 기록에 경고로 남음)
+      - name: 공사 화단 목록 수집
+        id: fetch
+        continue-on-error: true
+        run: python3 scripts/fetch_roses.py
+
+      - name: 데이터 정제
+        run: python3 scripts/build_data.py
+      - name: 데이터·수집 테스트
+        run: python3 -m unittest discover -s tests
+      - name: 판정 로직 테스트
+        run: node tests/run.mjs
+      - name: 파일 하나 버전 만들기
+        run: python3 scripts/build_single.py
+
+      # 품종·꽃색 등 내용이 바뀐 날만 커밋 (수집 시각만 바뀐 날은 커밋하지 않음)
+      - name: 바뀐 데이터 커밋
+        run: |
+          if git diff --quiet -- raw/roses_by_garden.csv; then
+            echo "데이터 변경 없음"
+          else
+            git add raw/roses_by_garden.csv raw/source_meta.json data
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "data: 장미화단 목록 자동 갱신 $(date -u +%F)"
+            git push
+          fi
+
+      - name: 배포 파일 모으기
+        run: |
+          mkdir _site
+          cp -r index.html css js data _site/
+          cp dist/*.html _site/
+          [ -d docs ] && cp -r docs _site/ || true
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: _site }
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

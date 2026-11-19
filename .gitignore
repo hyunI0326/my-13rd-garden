@@ -1,0 +1,5 @@
+.DS_Store
+__pycache__/
+.claude/
+# GitHub Actions가 배포할 때 새로 만든다 (카톡용 파일은 배포 사이트에서 받기)
+dist/

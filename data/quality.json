@@ -1,0 +1,1490 @@
+{
+ "sources": [
+  {
+   "name": "올림픽공원 장미화단 안내 (12개 화단 품종 목록)",
+   "org": "한국체육산업개발",
+   "url": "https://www.ksponco.or.kr/olympicpark/menu.es?mid=a20403040100",
+   "how": "화단별 목록(C01~C12)을 하루 한 번 자동으로 받아 정리",
+   "used": true
+  },
+  {
+   "name": "올림픽공원 장미광장소개 (계통별 특성 설명)",
+   "org": "한국체육산업개발",
+   "url": "https://www.ksponco.or.kr/olympicpark/menu.es?mid=a20403010000",
+   "how": "계통(HT·AT·FL·LA·CL) 설명 문구를 인용",
+   "used": true
+  }
+ ],
+ "datasets": [
+  {
+   "id": "15056986",
+   "name": "한국체육산업개발_올림픽공원 장미광장",
+   "role": "대조 예정 자료",
+   "url": "https://www.data.go.kr/data/15056986/openapi.do",
+   "status": "활용신청 후 화단 목록과 대조 예정"
+  },
+  {
+   "id": "15024888",
+   "name": "한국체육산업개발_올림픽공원 수목정보",
+   "role": "대조 예정 자료",
+   "url": "https://www.data.go.kr/data/15024888/openapi.do",
+   "status": "활용신청 후 화단 목록과 대조 예정 (포털 안내상 화단별 장미 182건)"
+  }
+ ],
+ "collectedAt": "2026-11-19",
+ "collectedAtFull": "2026-11-19T15:29+09:00",
+ "collectMethod": "auto",
+ "totals": {
+  "rows": 182,
+  "varieties": 153,
+  "gardens": 12,
+  "colorRawDistinct": 111,
+  "parkTotalVarieties": 165
+ },
+ "gardenCountDist": {
+  "1": 129,
+  "2": 19,
+  "3": 5
+ },
+ "colorGroups": {
+  "분홍": 47,
+  "빨강": 29,
+  "노랑": 21,
+  "주황": 23,
+  "흰색": 16,
+  "보라": 3,
+  "복색": 43
+ },
+ "colorMethods": {
+  "rule": 173,
+  "manual": 9
+ },
+ "colorMap": [
+  {
+   "raw": "검붉은색",
+   "count": 2,
+   "group": "빨강",
+   "method": "manual",
+   "keyword": null,
+   "note": "임시 지정 - 11/21 확정 필요",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "겉면적색,뒷면백색",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "흰색",
+    "빨강"
+   ]
+  },
+  {
+   "raw": "깊이 있는 적색",
+   "count": 1,
+   "group": "빨강",
+   "method": "rule",
+   "keyword": "적",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "노란색",
+   "count": 1,
+   "group": "노랑",
+   "method": "manual",
+   "keyword": null,
+   "note": "규칙의 '노랑'과 글자가 달라 빠짐",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "노랑",
+   "count": 2,
+   "group": "노랑",
+   "method": "rule",
+   "keyword": "노랑",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "담황, 도홍색",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "노랑",
+    "분홍"
+   ]
+  },
+  {
+   "raw": "등색",
+   "count": 1,
+   "group": "주황",
+   "method": "manual",
+   "keyword": null,
+   "note": "등색(橙色)=주황 - 11/21 확정 필요",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "라벤더 자색",
+   "count": 1,
+   "group": "보라",
+   "method": "rule",
+   "keyword": "라벤더",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "라벤더 핑크",
+   "count": 2,
+   "group": "분홍",
+   "method": "rule",
+   "keyword": "핑크",
+   "note": "",
+   "review": true,
+   "alsoHits": [
+    "보라"
+   ]
+  },
+  {
+   "raw": "레드 벨벳",
+   "count": 1,
+   "group": "빨강",
+   "method": "rule",
+   "keyword": "레드",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "로즈핑크",
+   "count": 5,
+   "group": "분홍",
+   "method": "rule",
+   "keyword": "핑크",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "로즈핑크, 백색",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "흰색",
+    "분홍"
+   ]
+  },
+  {
+   "raw": "루비 적색",
+   "count": 1,
+   "group": "빨강",
+   "method": "rule",
+   "keyword": "적",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "밝은 로즈핑크",
+   "count": 1,
+   "group": "분홍",
+   "method": "rule",
+   "keyword": "핑크",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "밝은 복숭아색",
+   "count": 1,
+   "group": "주황",
+   "method": "rule",
+   "keyword": "복숭아",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "밝은 적색",
+   "count": 1,
+   "group": "빨강",
+   "method": "rule",
+   "keyword": "적",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "밝은 주황색",
+   "count": 2,
+   "group": "주황",
+   "method": "rule",
+   "keyword": "주황",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "밝은 핑크",
+   "count": 1,
+   "group": "분홍",
+   "method": "rule",
+   "keyword": "핑크",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "밝은적색",
+   "count": 1,
+   "group": "빨강",
+   "method": "rule",
+   "keyword": "적",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "백색",
+   "count": 7,
+   "group": "흰색",
+   "method": "rule",
+   "keyword": "백",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "백색, 적색",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "흰색",
+    "빨강"
+   ]
+  },
+  {
+   "raw": "백색에 테두리 핑크",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": "테두리",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "흰색",
+    "분홍"
+   ]
+  },
+  {
+   "raw": "벽돌색",
+   "count": 2,
+   "group": "빨강",
+   "method": "manual",
+   "keyword": null,
+   "note": "임시 지정 - 주황으로 볼지 11/21 확정 필요",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "보라색",
+   "count": 1,
+   "group": "보라",
+   "method": "rule",
+   "keyword": "보라",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "복숭아색",
+   "count": 3,
+   "group": "주황",
+   "method": "rule",
+   "keyword": "복숭아",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "분홍",
+   "count": 1,
+   "group": "분홍",
+   "method": "rule",
+   "keyword": "분홍",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "분홍색",
+   "count": 5,
+   "group": "분홍",
+   "method": "rule",
+   "keyword": "분홍",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "붉은, 짙은 복숭아색",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "주황"
+   ]
+  },
+  {
+   "raw": "붉은색",
+   "count": 1,
+   "group": "빨강",
+   "method": "manual",
+   "keyword": null,
+   "note": "임시 지정 - 11/21 확정 필요",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "붉은핑크의 벽돌색",
+   "count": 1,
+   "group": "분홍",
+   "method": "rule",
+   "keyword": "핑크",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "빛나는 적자색, 백색",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "흰색",
+    "빨강"
+   ]
+  },
+  {
+   "raw": "산호색",
+   "count": 1,
+   "group": "주황",
+   "method": "manual",
+   "keyword": null,
+   "note": "코랄(산호)과 같은 색 - 11/21 확정 필요",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "살구색",
+   "count": 1,
+   "group": "주황",
+   "method": "rule",
+   "keyword": "살구",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "살구색, 복숭아색",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "주황"
+   ]
+  },
+  {
+   "raw": "살구색, 중심은 짙은 핑크",
+   "count": 2,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "주황",
+    "분홍"
+   ]
+  },
+  {
+   "raw": "살구색, 중심은짙은핑크",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "주황",
+    "분홍"
+   ]
+  },
+  {
+   "raw": "새먼 핑크",
+   "count": 2,
+   "group": "주황",
+   "method": "rule",
+   "keyword": "새먼",
+   "note": "",
+   "review": true,
+   "alsoHits": [
+    "분홍"
+   ]
+  },
+  {
+   "raw": "새먼핑크",
+   "count": 2,
+   "group": "주황",
+   "method": "rule",
+   "keyword": "새먼",
+   "note": "",
+   "review": true,
+   "alsoHits": [
+    "분홍"
+   ]
+  },
+  {
+   "raw": "선명한 주홍색",
+   "count": 1,
+   "group": "빨강",
+   "method": "rule",
+   "keyword": "주홍",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "선명한 황색",
+   "count": 4,
+   "group": "노랑",
+   "method": "rule",
+   "keyword": "황",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "소프트 새먼핑크",
+   "count": 1,
+   "group": "주황",
+   "method": "rule",
+   "keyword": "새먼",
+   "note": "",
+   "review": true,
+   "alsoHits": [
+    "분홍"
+   ]
+  },
+  {
+   "raw": "소프트 핑크",
+   "count": 2,
+   "group": "분홍",
+   "method": "rule",
+   "keyword": "핑크",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "순백색",
+   "count": 3,
+   "group": "흰색",
+   "method": "rule",
+   "keyword": "백",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "연노랑, 분홍색",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "노랑",
+    "분홍"
+   ]
+  },
+  {
+   "raw": "연노랑색",
+   "count": 1,
+   "group": "노랑",
+   "method": "rule",
+   "keyword": "노랑",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "연분홍",
+   "count": 1,
+   "group": "분홍",
+   "method": "rule",
+   "keyword": "분홍",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "연분홍색",
+   "count": 1,
+   "group": "분홍",
+   "method": "rule",
+   "keyword": "분홍",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "연주홍색",
+   "count": 1,
+   "group": "빨강",
+   "method": "rule",
+   "keyword": "주홍",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "옅은 베이지",
+   "count": 1,
+   "group": "흰색",
+   "method": "manual",
+   "keyword": null,
+   "note": "임시 지정 - 11/21 확정 필요",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "옅은 복숭아색, 백색",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "흰색",
+    "주황"
+   ]
+  },
+  {
+   "raw": "옅은 분홍",
+   "count": 1,
+   "group": "분홍",
+   "method": "rule",
+   "keyword": "분홍",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "옅은 살구색",
+   "count": 1,
+   "group": "주황",
+   "method": "rule",
+   "keyword": "살구",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "옅은 살구색, 백색",
+   "count": 3,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "흰색",
+    "주황"
+   ]
+  },
+  {
+   "raw": "옅은 새먼핑크",
+   "count": 1,
+   "group": "주황",
+   "method": "rule",
+   "keyword": "새먼",
+   "note": "",
+   "review": true,
+   "alsoHits": [
+    "분홍"
+   ]
+  },
+  {
+   "raw": "옅은 크림 백색",
+   "count": 1,
+   "group": "흰색",
+   "method": "rule",
+   "keyword": "백",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "옅은 핑크",
+   "count": 1,
+   "group": "분홍",
+   "method": "rule",
+   "keyword": "핑크",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "오렌지",
+   "count": 1,
+   "group": "주황",
+   "method": "rule",
+   "keyword": "오렌지",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "오렌지 핑크",
+   "count": 1,
+   "group": "주황",
+   "method": "rule",
+   "keyword": "오렌지",
+   "note": "",
+   "review": true,
+   "alsoHits": [
+    "분홍"
+   ]
+  },
+  {
+   "raw": "자색을 띈 흑홍색",
+   "count": 1,
+   "group": "빨강",
+   "method": "rule",
+   "keyword": "흑홍",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "자청색",
+   "count": 1,
+   "group": "보라",
+   "method": "rule",
+   "keyword": "청",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "적색",
+   "count": 7,
+   "group": "빨강",
+   "method": "rule",
+   "keyword": "적",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "적색, 백색",
+   "count": 2,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "흰색",
+    "빨강"
+   ]
+  },
+  {
+   "raw": "적색으로 중심이 황색",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": "중심",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "노랑",
+    "빨강"
+   ]
+  },
+  {
+   "raw": "적자색",
+   "count": 1,
+   "group": "빨강",
+   "method": "rule",
+   "keyword": "적",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "적자색, 중심이 백색",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "흰색",
+    "빨강"
+   ]
+  },
+  {
+   "raw": "적홍색",
+   "count": 1,
+   "group": "빨강",
+   "method": "rule",
+   "keyword": "적홍",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "주홍색",
+   "count": 1,
+   "group": "빨강",
+   "method": "rule",
+   "keyword": "주홍",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "주홍색을 띤 밝은 적색",
+   "count": 1,
+   "group": "빨강",
+   "method": "rule",
+   "keyword": "적",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "주황,크림황의 양색",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "흰색",
+    "주황",
+    "노랑"
+   ]
+  },
+  {
+   "raw": "주황색",
+   "count": 3,
+   "group": "주황",
+   "method": "rule",
+   "keyword": "주황",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "주황색, 백색",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "흰색",
+    "주황",
+    "노랑"
+   ]
+  },
+  {
+   "raw": "주황색, 새먼핑크",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "주황",
+    "노랑",
+    "분홍"
+   ]
+  },
+  {
+   "raw": "주황색, 안쪽황색",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "주황",
+    "노랑"
+   ]
+  },
+  {
+   "raw": "진분홍",
+   "count": 1,
+   "group": "분홍",
+   "method": "rule",
+   "keyword": "분홍",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "진분홍색",
+   "count": 3,
+   "group": "분홍",
+   "method": "rule",
+   "keyword": "분홍",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "진한 핑크",
+   "count": 1,
+   "group": "분홍",
+   "method": "rule",
+   "keyword": "핑크",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "진홍색",
+   "count": 1,
+   "group": "빨강",
+   "method": "rule",
+   "keyword": "진홍",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "짙은 로즈",
+   "count": 1,
+   "group": "분홍",
+   "method": "rule",
+   "keyword": "로즈",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "짙은 로즈 핑크",
+   "count": 1,
+   "group": "분홍",
+   "method": "rule",
+   "keyword": "핑크",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "짙은 로즈핑크",
+   "count": 1,
+   "group": "분홍",
+   "method": "rule",
+   "keyword": "핑크",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "짙은 복숭아색",
+   "count": 2,
+   "group": "주황",
+   "method": "rule",
+   "keyword": "복숭아",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "짙은 살구색, 오렌지색",
+   "count": 2,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "주황"
+   ]
+  },
+  {
+   "raw": "짙은 적색",
+   "count": 2,
+   "group": "빨강",
+   "method": "rule",
+   "keyword": "적",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "짙은 핑크",
+   "count": 1,
+   "group": "분홍",
+   "method": "rule",
+   "keyword": "핑크",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "코럴 핑크",
+   "count": 3,
+   "group": "분홍",
+   "method": "rule",
+   "keyword": "핑크",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "코럴 핑크, 뒷면 약간의 크림색",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "흰색",
+    "분홍"
+   ]
+  },
+  {
+   "raw": "코럴 핑크색",
+   "count": 1,
+   "group": "분홍",
+   "method": "rule",
+   "keyword": "핑크",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "크림 레드",
+   "count": 1,
+   "group": "빨강",
+   "method": "rule",
+   "keyword": "레드",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "크림 백색",
+   "count": 1,
+   "group": "흰색",
+   "method": "rule",
+   "keyword": "백",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "크림 베이지",
+   "count": 1,
+   "group": "흰색",
+   "method": "rule",
+   "keyword": "크림",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "크림색, 백색",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "흰색"
+   ]
+  },
+  {
+   "raw": "크림색, 옅은 복숭아색",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "주황"
+   ]
+  },
+  {
+   "raw": "크림색, 중심은 황색",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "노랑"
+   ]
+  },
+  {
+   "raw": "테두리 분홍색, 안쪽황색",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "노랑",
+    "분홍"
+   ]
+  },
+  {
+   "raw": "파스텔 핑크",
+   "count": 2,
+   "group": "분홍",
+   "method": "rule",
+   "keyword": "핑크",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "핑크",
+   "count": 3,
+   "group": "분홍",
+   "method": "rule",
+   "keyword": "핑크",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "핑크, 중심은 점차 백색",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "흰색",
+    "분홍"
+   ]
+  },
+  {
+   "raw": "핑크색",
+   "count": 4,
+   "group": "분홍",
+   "method": "rule",
+   "keyword": "핑크",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "홍색",
+   "count": 3,
+   "group": "분홍",
+   "method": "rule",
+   "keyword": "홍색",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "황금색, 연노랑",
+   "count": 2,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "노랑"
+   ]
+  },
+  {
+   "raw": "황색",
+   "count": 13,
+   "group": "노랑",
+   "method": "rule",
+   "keyword": "황",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "황색 빛을 띤 백색",
+   "count": 1,
+   "group": "흰색",
+   "method": "rule",
+   "keyword": "백",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "황색, 복숭아색",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "주황",
+    "노랑"
+   ]
+  },
+  {
+   "raw": "황색, 적색",
+   "count": 3,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "노랑",
+    "빨강"
+   ]
+  },
+  {
+   "raw": "황색, 홍색",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "노랑",
+    "분홍"
+   ]
+  },
+  {
+   "raw": "황색과 적색",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": "과",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "노랑",
+    "빨강"
+   ]
+  },
+  {
+   "raw": "황색을 띤 크림색",
+   "count": 1,
+   "group": "흰색",
+   "method": "rule",
+   "keyword": "크림",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "흑적색",
+   "count": 1,
+   "group": "빨강",
+   "method": "rule",
+   "keyword": "적",
+   "note": "",
+   "review": false,
+   "alsoHits": []
+  },
+  {
+   "raw": "흰 바탕에 도홍색",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": "바탕",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "흰색",
+    "분홍"
+   ]
+  },
+  {
+   "raw": "흰 바탕에 코럴 핑크",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": "바탕",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "흰색",
+    "분홍"
+   ]
+  },
+  {
+   "raw": "흰색, 연분홍",
+   "count": 1,
+   "group": "복색",
+   "method": "rule",
+   "keyword": ",",
+   "note": "",
+   "review": false,
+   "alsoHits": [
+    "흰색",
+    "분홍"
+   ]
+  }
+ ],
+ "colorRules": [
+  {
+   "group": "복색",
+   "keywords": [
+    ",",
+    "복색",
+    "와",
+    "과",
+    "중심",
+    "안쪽",
+    "테두리",
+    "바탕",
+    "뒷면",
+    "양색"
+   ]
+  },
+  {
+   "group": "빨강",
+   "keywords": [
+    "주홍",
+    "진홍",
+    "적홍",
+    "흑홍"
+   ]
+  },
+  {
+   "group": "흰색",
+   "keywords": [
+    "백",
+    "흰",
+    "화이트",
+    "크림",
+    "아이보리"
+   ]
+  },
+  {
+   "group": "주황",
+   "keywords": [
+    "주황",
+    "오렌지",
+    "살구",
+    "새먼",
+    "연어",
+    "코랄",
+    "복숭아",
+    "피치",
+    "구리",
+    "동"
+   ]
+  },
+  {
+   "group": "노랑",
+   "keywords": [
+    "황",
+    "노랑",
+    "옐로",
+    "레몬",
+    "골드",
+    "금"
+   ]
+  },
+  {
+   "group": "분홍",
+   "keywords": [
+    "핑크",
+    "분홍",
+    "로즈",
+    "홍색"
+   ]
+  },
+  {
+   "group": "빨강",
+   "keywords": [
+    "적",
+    "빨강",
+    "레드",
+    "벨벳",
+    "크림슨"
+   ]
+  },
+  {
+   "group": "보라",
+   "keywords": [
+    "보라",
+    "라벤더",
+    "자주",
+    "퍼플",
+    "블루",
+    "청",
+    "라일락"
+   ]
+  }
+ ],
+ "lineageDist": {
+  "LA": 28,
+  "CL": 33,
+  "HT": 56,
+  "FL": 41,
+  "AT": 19,
+  "미기재": 5
+ },
+ "lineageConflicts": [
+  {
+   "name": "알바 메이딜란드(Alba Meidiland)",
+   "gardens": [
+    "C01 제우스 LA",
+    "C04 데메테르 CL"
+   ]
+  },
+  {
+   "name": "찰스톤(Charleston)",
+   "gardens": [
+    "C09 아테나 FL",
+    "C10 디오니소스 CL",
+    "C11 헤르메스 FL"
+   ]
+  }
+ ],
+ "lineageMissing": [
+  {
+   "name": "평화의 문(平和之門) : Peace Gate",
+   "garden": "C12 아프로디테",
+   "raw": "-"
+  },
+  {
+   "name": "열정(熱情) : Ardor",
+   "garden": "C12 아프로디테",
+   "raw": "-"
+  },
+  {
+   "name": "만남 : Rendezvous",
+   "garden": "C12 아프로디테",
+   "raw": "-"
+  },
+  {
+   "name": "환희(歡喜) : Delight",
+   "garden": "C12 아프로디테",
+   "raw": "-"
+  },
+  {
+   "name": "아리아(雅利娥) : Aria",
+   "garden": "C12 아프로디테",
+   "raw": "-"
+  }
+ ],
+ "colorGroupConflicts": [],
+ "countryDist": {
+  "프랑스": 69,
+  "독일": 29,
+  "미국": 26,
+  "일본": 25,
+  "한국": 19,
+  "네덜란드": 9,
+  "영국": 5
+ },
+ "countryFixes": [
+  {
+   "raw": "미 국",
+   "clean": "미국",
+   "count": 3
+  },
+  {
+   "raw": "독 일",
+   "clean": "독일",
+   "count": 1
+  },
+  {
+   "raw": "네델란드",
+   "clean": "네덜란드",
+   "count": 1
+  },
+  {
+   "raw": "일 본",
+   "clean": "일본",
+   "count": 5
+  },
+  {
+   "raw": "한 국",
+   "clean": "한국",
+   "count": 9
+  }
+ ],
+ "emptyColumns": [
+  {
+   "field": "data02 (특성)",
+   "note": "원본 182행 모두 비어 있음",
+   "filled": 0
+  }
+ ],
+ "openRequests": [
+  {
+   "title": "장미 품종별 특성 칼럼 채우기",
+   "detail": "원본 JSON의 특성(data02)이 전부 비어 있어 향기·꽃 크기·개화 시기를 규칙으로 쓸 수 없습니다."
+  },
+  {
+   "title": "화단별 배치 좌표 개방",
+   "detail": "좌표가 있으면 현장 동선 안내를 만들 수 있습니다."
+  },
+  {
+   "title": "꽃색 표기 통일",
+   "detail": "같은 색이 띄어쓰기·표현만 달리 111가지로 적혀 있습니다."
+  }
+ ]
+}
