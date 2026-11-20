@@ -7,7 +7,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '0 18 * * *'   # UTC 18:00 = 한국 03:00
+    - cron: '0 21 * * *'   # UTC 21:00 = 한국 06:00
   workflow_dispatch:
 
 permissions:
