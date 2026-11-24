@@ -22,6 +22,8 @@ async function getJson(name) {
   return res.json();
 }
 
+export const loadPhotoReferences = () => getJson('photo-references');
+
 export async function loadData() {
   if (cache) return cache;
   const [varieties, gardens, quality] = await Promise.all(

@@ -1,6 +1,7 @@
 // 판정·유사도 로직 테스트. 픽스처는 data/varieties.json의 실제 품종 값을 옮겨 적었다.
 import { test, eq, ok } from './harness.js';
 import { judge } from '../js/lib/rules.js';
+import { planVisit, photoResult } from '../js/lib/visit.js';
 import { rankGardens, cosine, profileFromVarieties } from '../js/lib/similarity.js';
 
 const V = (nameKo, lineage, lineageStatus, colorGroup, country) => ({ nameKo, lineage, lineageStatus, colorGroup, country });
@@ -91,4 +92,32 @@ test('팀원 검토 조합: 칵테일 + 골드리프 + 조지베스트는 통과
   ]);
   eq(r.overall, 'success');
   eq(r.badges.find((b) => b.id === 'world').earned, true);
+});
+
+test('여러 품종의 등록 화단이 겹치면 가장 적게 방문하는 조합을 고른다', () => {
+  const pick = (id, ...codes) => ({ id, gardens: codes.map((code) => ({ code, god: code })) });
+  const a = pick('a', 'C01', 'C04');
+  const b = pick('b', 'C02', 'C04');
+  const c = pick('c', 'C02', 'C05');
+  const plan = planVisit([a, b, c, pick('missing')]);
+  eq(plan.stops.map(({ code, varieties }) => [code, varieties.map((v) => v.id)]), [
+    ['C01', ['a']], ['C02', ['b', 'c']],
+  ]);
+  eq(plan.unlisted.map((v) => v.id), ['missing']);
+  eq(planVisit([]), { stops: [], unlisted: [] });
+  eq(planVisit([a, b]).stops.map((g) => g.code), ['C04']);
+});
+
+test('사진이 다른 품종과 더 닮거나 후보를 구분하기 어려우면 알려 준다', () => {
+  const references = [
+    { id: 'a', samples: [{ embedding: [1, 0, 0] }] },
+    { id: 'b', samples: [{ embedding: [0, 1, 0] }, { embedding: [0, .9, .1] }] },
+  ];
+  eq(photoResult('a', [1, 0, 0], references).status, 'similar');
+  eq(photoResult('a', [0, .9, .1], references).match.id, 'b');
+  eq(photoResult('a', [0, 1, 0], references).status, 'other');
+  eq(photoResult('a', [1, 1, 0], references).status, 'uncertain');
+  eq(photoResult('a', [0, 0, 1], references).status, 'uncertain');
+  eq(photoResult('c', [1, 0, 0], references).status, 'unavailable');
+  eq(photoResult('a', [1], references).status, 'uncertain');
 });

@@ -9,10 +9,11 @@ import * as gardens from './pages/gardens.js';
 import * as finder from './pages/finder.js';
 import * as design from './pages/design.js';
 import * as card from './pages/card.js';
+import * as visit from './pages/visit.js';
 import * as report from './pages/report.js';
 import * as teacher from './pages/teacher.js';
 
-const ROUTES = { '': home, gardens, finder, design, card, report, teacher };
+const ROUTES = { '': home, gardens, finder, design, card, visit, report, teacher };
 
 const main = document.getElementById('main');
 let current = { path: null, page: null, cleanup: null };
@@ -24,7 +25,9 @@ function parseHash() {
 
 function updateNav(path) {
   document.querySelectorAll('[data-nav]').forEach((a) => {
-    a.toggleAttribute('aria-current', a.dataset.nav === path);
+    const active = a.dataset.nav === path;
+    a.toggleAttribute('aria-current', active);
+    if (active && path !== current.path) a.scrollIntoView({ block: 'nearest', inline: 'nearest' });
   });
   const n = getState().picks.length;
   const tray = document.getElementById('tray-count');

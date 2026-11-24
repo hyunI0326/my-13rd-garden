@@ -40,6 +40,7 @@ export function render(root, { data }) {
     canvas,
     h('div', { class: 'actions' },
       h('button', { class: 'btn btn-primary', onclick: () => canvasToPng(canvas, `13번째화단_${today.toISOString().slice(0, 10)}.png`) }, 'PNG로 저장'),
-      h('a', { class: 'btn', href: '#/design' }, '다시 고치기')),
+      h('a', { class: 'btn', href: '#/visit' }, '내가 고른 장미 찾아가기'),
+      h('a', { class: 'btn btn-ghost', href: '#/design' }, '다시 고치기')),
   );
 }

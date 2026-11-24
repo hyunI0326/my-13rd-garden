@@ -115,6 +115,7 @@ export function render(root, { data }) {
         class: `btn btn-primary${result.complete ? '' : ' disabled'}`,
         href: result.complete ? '#/card' : null, 'aria-disabled': String(!result.complete),
       }, '설계 카드 만들기'),
+      vs.length ? h('a', { class: 'btn', href: '#/visit' }, '내가 고른 장미 찾아가기') : null,
       h('a', { class: 'btn', href: '#/finder' }, '장미 더 찾기'),
       vs.length ? h('button', { class: 'btn btn-ghost', onclick: () => { if (confirm('고른 장미와 이유를 모두 지울까요?')) resetDesign(); } }, '처음부터') : null),
     h('p', { class: 'muted small legend-colors' }, '꽃색 묶음: ', ['분홍', '빨강', '노랑', '주황', '흰색', '보라', '복색'].map((c) => h('span', {}, swatch(c, 10), c))),
