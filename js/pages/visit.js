@@ -7,25 +7,14 @@ import { pickedVarieties } from './design.js';
 
 export const title = '내가 고른 장미 찾아가기';
 
-function referencePicture(sample, name) {
-  return h('figure', { class: 'visit-picture' },
-    h('img', {
-      src: sample.image, alt: `${name} 기준 사진`, loading: 'lazy',
-      referrerpolicy: 'no-referrer', onerror: (event) => event.currentTarget.remove(),
-    }),
-    h('figcaption', { class: 'small' },
-      h('a', { href: sample.source, target: '_blank', rel: 'noopener' }, `${name} 기준 사진`),
-      ` · ${sample.artist} · ${sample.license}`));
-}
+function photoCheck(picks, byId, section) {
+  const content = h('div', {}, h('p', { role: 'status' }, '품종 목록을 불러오는 중이에요.'));
+  section.append(h('h2', {}, '꽃 사진으로 품종 판별'), content);
 
-function photoMission(picks, byId, section, onFound) {
-  const content = h('div', {}, h('p', { role: 'status' }, '기준 사진 목록을 불러오는 중이에요.'));
-  section.append(h('h2', {}, '사진으로 찾았는지 판정하기'), content);
-
-  let closed = false;
   let request = 0;
   let previewUrl;
-  const clearPreview = () => {
+  let closed = false;
+  const clearPhoto = () => {
     request += 1;
     if (previewUrl) URL.revokeObjectURL(previewUrl);
     previewUrl = undefined;
@@ -34,107 +23,97 @@ function photoMission(picks, byId, section, onFound) {
   loadPhotoReferences().then((catalog) => {
     if (closed) return;
     const references = catalog.filter(({ id }) => byId.has(id));
-    const supported = new Map(references.map((entry) => [entry.id, entry]));
+    const supported = new Set(references.map(({ id }) => id));
+    const selected = new Set(picks.map(({ id }) => id));
+    const options = [...picks, ...references.filter(({ id }) => !selected.has(id)).map(({ id }) => byId.get(id))];
     const controls = h('div');
-    const select = h('select', { id: 'visit-target', onchange: () => showTarget() },
-      picks.map((v) => h('option', { value: v.id }, v.nameKo + (supported.has(v.id) ? ' · 사진 판정 가능' : ''))));
-    select.value = picks.find((v) => supported.has(v.id))?.id ?? picks[0].id;
+    const select = h('select', { id: 'visit-target', onchange: showTarget },
+      h('option', { value: '' }, '품종 선택'),
+      options.map((v) => h('option', { value: v.id }, v.nameKo + (supported.has(v.id) ? '' : ' · 사진 판정 미지원'))));
+    select.value = picks.find(({ id }) => supported.has(id))?.id ?? picks[0]?.id ?? '';
 
     function showTarget() {
-      clearPreview();
+      clearPhoto();
       const target = byId.get(select.value);
-      const reference = supported.get(target.id);
-      const supportedNames = references.map(({ id }) => byId.get(id).nameKo).join(' · ');
-      if (!reference) {
-        controls.replaceChildren(
-          h('p', { role: 'status' }, '이 품종의 기준 사진을 준비 중이에요. 현장 표찰로 확인해 주세요.'),
-          h('p', { class: 'muted small' }, `사진 판정 가능 품종: ${supportedNames}`));
+      if (!target) {
+        controls.replaceChildren();
         return;
       }
-      const status = h('div', { role: 'status', class: 'visit-result' });
-      const preview = h('div', { class: 'visit-photos' });
-      const resultPicture = h('div');
-      const choose = h('input', { id: 'visit-photo', type: 'file', accept: 'image/*', onchange: compare });
+      if (!supported.has(target.id)) {
+        controls.replaceChildren(h('p', { role: 'status' }, '이 품종은 사진 판정을 지원하지 않아요. 비교할 다른 품종을 골라 주세요.'));
+        return;
+      }
 
-      async function compare(event) {
+      const status = h('p', { role: 'status', class: 'visit-result' });
+      const preview = h('div', { class: 'visit-preview' });
+      const choose = h('input', { id: 'visit-photo', type: 'file', accept: 'image/*', onchange: analyze });
+
+      async function analyze(event) {
         const file = event.currentTarget.files[0];
-        clearPreview();
+        clearPhoto();
         const attempt = request;
-        preview.replaceChildren(referencePicture(reference.samples[0], target.nameKo));
-        resultPicture.replaceChildren();
+        preview.replaceChildren();
         status.removeAttribute('data-outcome');
         status.textContent = '';
         if (!file) return;
         if ((file.type && !file.type.startsWith('image/')) || file.size > 15 * 1024 * 1024) {
-          status.textContent = '15MB 이하의 사진을 골라 주세요.';
+          status.textContent = '15MB 이하의 꽃 사진을 골라 주세요.';
           return;
         }
 
         previewUrl = URL.createObjectURL(file);
-        const userPhoto = h('img', { src: previewUrl, alt: '내가 올린 장미 사진' });
-        status.textContent = '사진을 확인하는 중이에요.';
+        const image = h('img', { src: previewUrl, alt: '올린 꽃 사진' });
+        status.textContent = '사진을 여는 중이에요.';
         try {
-          await userPhoto.decode();
+          await image.decode();
         } catch {
           if (request === attempt) status.textContent = '사진을 열 수 없어요. JPG 또는 PNG 사진을 골라 주세요.';
           return;
         }
         if (request !== attempt) return;
-        preview.prepend(h('figure', { class: 'visit-picture' }, userPhoto, h('figcaption', { class: 'small' }, '내 사진')));
-        status.textContent = `사진 속 장미가 ${target.nameKo}인지 판정하는 중이에요. 처음에는 모델을 내려받아요.`;
+        preview.append(image);
+        status.textContent = '사진을 분석하고 있어요.';
         try {
           const features = await describePhoto(file);
           if (request !== attempt) return;
-          const result = photoResult(target.id, features, references);
-          status.dataset.outcome = result.status;
-          if (result.status === 'found') {
-            onFound(target.id);
-            status.replaceChildren(
-              h('strong', {}, '찾았어요!'),
-              h('p', {}, `관찰 기록에 ${target.nameKo} 사진 판정을 저장했어요.`));
-            preview.lastElementChild.replaceWith(referencePicture(result.match.sample, target.nameKo));
-          } else {
-            const alternative = result.match && byId.get(result.match.id).nameKo;
-            status.replaceChildren(
-              h('strong', {}, '아직 찾지 못했어요'),
-              h('p', {}, alternative
-                ? `올린 사진은 ${alternative}에 더 가까워요. ${target.nameKo} 표찰을 살펴보고 다시 찍어 보세요.`
-                : `올린 사진에서 ${target.nameKo} 품종을 확인하기 어려워요. 꽃을 가까이 찍어 다시 올려 주세요.`));
-            if (alternative) resultPicture.replaceChildren(referencePicture(result.match.sample, alternative));
-          }
+          const verdict = photoResult(target.id, features, references);
+          status.dataset.outcome = verdict;
+          status.textContent = verdict === 'match' ? '같은 품종' : '품종 불일치';
         } catch {
           if (request === attempt) {
             choose.value = '';
-            status.textContent = '사진을 판정하지 못했어요. 인터넷 연결을 확인하고 다시 시도해 주세요.';
+            status.textContent = '사진을 분석할 수 없어요. 인터넷 연결을 확인하고 다시 올려 주세요.';
           }
         }
       }
 
-      preview.append(referencePicture(reference.samples[0], target.nameKo));
       controls.replaceChildren(
-        h('p', { class: 'muted small' }, '꽃 한 송이가 가운데 오도록 찍어 주세요. 사진은 이 브라우저 안에서만 처리해요.'),
-        h('label', { class: 'field' }, h('span', {}, '장미 사진 선택 (최대 15MB)'), choose),
-        status, preview, resultPicture);
+        h('label', { class: 'field' }, h('span', {}, '꽃 사진 업로드 (최대 15MB)'), choose),
+        status,
+        preview,
+        h('p', { class: 'muted small' }, '꽃 한 송이가 가운데 오도록 찍어 주세요. 사진은 이 브라우저 안에서 처리해요.'));
     }
 
     content.replaceChildren(
-      h('div', { class: 'select' }, h('label', { for: 'visit-target' }, '찾을 장미'), select),
+      h('div', { class: 'select' }, h('label', { for: 'visit-target' }, '비교할 품종'), select),
       controls);
     showTarget();
   }).catch(() => {
-    if (!closed) content.replaceChildren(h('p', { role: 'status' }, '기준 사진을 불러오지 못했어요. 현장 표찰로 확인해 주세요.'));
+    if (!closed) content.replaceChildren(h('p', { role: 'status' }, '품종 목록을 불러올 수 없어요. 새로고침해 주세요.'));
   });
 
-  return () => { closed = true; clearPreview(); };
+  return () => { closed = true; clearPhoto(); };
 }
 
 export function render(root, { data }) {
   const picks = pickedVarieties(data);
-  root.append(pageHeader(title, '등록 화단에 들러 사진을 올리면 고른 장미를 찾았는지 판정해요.'));
+  const photoPanel = h('section', { class: 'panel visit-photo-panel' });
+  root.append(pageHeader(title, '비교할 품종을 고르고 꽃 사진을 올려 보세요.'), photoPanel);
+  const cleanup = photoCheck(picks, data.byId, photoPanel);
 
   if (!picks.length) {
     root.append(h('a', { class: 'btn btn-primary', href: '#/finder' }, '찾아갈 장미 고르기'));
-    return;
+    return cleanup;
   }
 
   const { stops, unlisted } = planVisit(picks);
@@ -149,18 +128,10 @@ export function render(root, { data }) {
 
   const observed = new Set(getState().observed ?? []);
   const foundByPhoto = new Set(getState().foundByPhoto ?? []);
-  const photoRecords = new Map();
   const progress = h('p', { role: 'status', class: 'visit-progress' });
   const updateProgress = () => {
     const done = picks.filter((v) => observed.has(v.id) || foundByPhoto.has(v.id)).length;
     progress.textContent = done === picks.length ? `고른 장미 ${done}종을 모두 찾았어요!` : `${picks.length}종 중 ${done}종 찾음`;
-  };
-  const recordPhoto = (id, found) => {
-    if (found) foundByPhoto.add(id);
-    else foundByPhoto.delete(id);
-    setState({ foundByPhoto: [...foundByPhoto] }, { silent: true });
-    photoRecords.get(id).hidden = !found;
-    updateProgress();
   };
   updateProgress();
 
@@ -171,8 +142,12 @@ export function render(root, { data }) {
       const photoRecord = h('span', { class: 'visit-photo-record small', hidden: !foundByPhoto.has(v.id) },
         '사진으로 찾음 ',
         h('button', { type: 'button', class: 'visit-undo', 'aria-label': `${v.nameKo} 사진 판정 취소`,
-          onclick: () => recordPhoto(v.id, false) }, '취소'));
-      photoRecords.set(v.id, photoRecord);
+          onclick: () => {
+            foundByPhoto.delete(v.id);
+            setState({ foundByPhoto: [...foundByPhoto] }, { silent: true });
+            photoRecord.hidden = true;
+            updateProgress();
+          } }, '취소'));
       return h('li', { class: 'slot visit-check' },
         h('div', { class: 'slot-body' },
           h('b', {}, v.nameKo),
@@ -191,8 +166,8 @@ export function render(root, { data }) {
           }), '표찰 확인'));
     })));
 
-  const compare = h('section', { class: 'panel' });
-  root.append(visitList, compare, checklist,
+  root.append(
+    h('details', { class: 'visit-field' }, h('summary', {}, '방문할 화단과 현장 기록'), visitList, checklist),
     h('a', { class: 'btn', href: '#/design' }, '내 화단으로 돌아가기'));
-  return photoMission(picks, data.byId, compare, (id) => recordPhoto(id, true));
+  return cleanup;
 }

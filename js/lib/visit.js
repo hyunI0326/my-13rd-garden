@@ -19,18 +19,16 @@ export function planVisit(varieties) {
   return { stops, unlisted };
 }
 
-// 선택한 품종이 비교 기준을 통과해야 미션에서 찾은 것으로 기록한다.
+// 선택 품종이 충분히 가깝고 두 번째 후보와 구분될 때 일치로 판정한다.
 export function photoResult(targetId, features, references) {
-  if (!references.some((reference) => reference.id === targetId)) return { status: 'unavailable' };
-  const ranked = references.flatMap(({ id, samples }) => {
-    const scores = samples.filter((sample) => sample.embedding.length === features.length)
-      .map((sample) => ({ sample, score: cosine(features, sample.embedding) }))
-      .filter(({ score }) => Number.isFinite(score))
-      .sort((a, b) => b.score - a.score);
-    return scores.length ? [{ id, ...scores[0] }] : [];
-  }).sort((a, b) => b.score - a.score);
+  if (!references.some(({ id }) => id === targetId)) return 'unavailable';
+  const ranked = references.map(({ id, samples }) => ({
+    id,
+    score: Math.max(...samples.filter(({ embedding }) => embedding.length === features.length)
+      .map(({ embedding }) => cosine(features, embedding) ?? -Infinity)),
+  })).filter(({ score }) => Number.isFinite(score)).sort((a, b) => b.score - a.score);
 
   const [first, second] = ranked;
-  if (!second || first.score < .72 || first.score - second.score < .06) return { status: 'not-found' };
-  return { status: first.id === targetId ? 'found' : 'not-found', match: first };
+  if (!second || first.score < .72 || first.score - second.score < .06) return 'mismatch';
+  return first.id === targetId ? 'match' : 'mismatch';
 }
