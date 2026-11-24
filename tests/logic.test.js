@@ -108,16 +108,18 @@ test('여러 품종의 등록 화단이 겹치면 가장 적게 방문하는 조
   eq(planVisit([a, b]).stops.map((g) => g.code), ['C04']);
 });
 
-test('사진이 다른 품종과 더 닮거나 후보를 구분하기 어려우면 알려 준다', () => {
+test('선택한 품종이 사진에서 가장 유력할 때만 찾은 것으로 판정한다', () => {
   const references = [
     { id: 'a', samples: [{ embedding: [1, 0, 0] }] },
     { id: 'b', samples: [{ embedding: [0, 1, 0] }, { embedding: [0, .9, .1] }] },
   ];
-  eq(photoResult('a', [1, 0, 0], references).status, 'similar');
-  eq(photoResult('a', [0, .9, .1], references).match.id, 'b');
-  eq(photoResult('a', [0, 1, 0], references).status, 'other');
-  eq(photoResult('a', [1, 1, 0], references).status, 'uncertain');
-  eq(photoResult('a', [0, 0, 1], references).status, 'uncertain');
+  eq(photoResult('a', [1, 0, 0], references).status, 'found');
+  eq(photoResult('b', [0, 1, 0], references).status, 'found');
+  const different = photoResult('a', [0, .9, .1], references);
+  eq(different.status, 'not-found');
+  eq(different.match.id, 'b');
+  eq(photoResult('a', [1, 1, 0], references), { status: 'not-found' });
+  eq(photoResult('a', [0, 0, 1], references), { status: 'not-found' });
+  eq(photoResult('a', [1], references), { status: 'not-found' });
   eq(photoResult('c', [1, 0, 0], references).status, 'unavailable');
-  eq(photoResult('a', [1], references).status, 'uncertain');
 });

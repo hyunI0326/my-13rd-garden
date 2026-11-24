@@ -2,7 +2,7 @@
 import { MAX_PICKS } from './lib/constants.js';
 
 const KEY = 'olpark13:v1';
-const DEFAULTS = { picks: [], reason: '', title: '', mode: 'photo', observed: [] };
+const DEFAULTS = { picks: [], reason: '', title: '', mode: 'photo', observed: [], foundByPhoto: [] };
 const listeners = new Set();
 
 function load() {
@@ -39,4 +39,4 @@ export function togglePick(id) {
   return 'added';
 }
 
-export function resetDesign() { setState({ picks: [], reason: '', title: '', observed: [] }); }
+export function resetDesign() { setState({ picks: [], reason: '', title: '', observed: [], foundByPhoto: [] }); }

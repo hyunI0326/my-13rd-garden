@@ -18,9 +18,9 @@ function referencePicture(sample, name) {
       ` · ${sample.artist} · ${sample.license}`));
 }
 
-function photoComparison(picks, byId, section) {
+function photoMission(picks, byId, section, onFound) {
   const content = h('div', {}, h('p', { role: 'status' }, '기준 사진 목록을 불러오는 중이에요.'));
-  section.append(h('h2', {}, '사진으로 비교하기'), content);
+  section.append(h('h2', {}, '사진으로 찾았는지 판정하기'), content);
 
   let closed = false;
   let request = 0;
@@ -37,7 +37,7 @@ function photoComparison(picks, byId, section) {
     const supported = new Map(references.map((entry) => [entry.id, entry]));
     const controls = h('div');
     const select = h('select', { id: 'visit-target', onchange: () => showTarget() },
-      picks.map((v) => h('option', { value: v.id }, v.nameKo + (supported.has(v.id) ? ' · 사진 비교 가능' : ''))));
+      picks.map((v) => h('option', { value: v.id }, v.nameKo + (supported.has(v.id) ? ' · 사진 판정 가능' : ''))));
     select.value = picks.find((v) => supported.has(v.id))?.id ?? picks[0].id;
 
     function showTarget() {
@@ -48,10 +48,10 @@ function photoComparison(picks, byId, section) {
       if (!reference) {
         controls.replaceChildren(
           h('p', { role: 'status' }, '이 품종의 기준 사진을 준비 중이에요. 현장 표찰로 확인해 주세요.'),
-          h('p', { class: 'muted small' }, `사진 비교 가능 품종: ${supportedNames}`));
+          h('p', { class: 'muted small' }, `사진 판정 가능 품종: ${supportedNames}`));
         return;
       }
-      const status = h('p', { role: 'status', class: 'visit-result' });
+      const status = h('div', { role: 'status', class: 'visit-result' });
       const preview = h('div', { class: 'visit-photos' });
       const resultPicture = h('div');
       const choose = h('input', { id: 'visit-photo', type: 'file', accept: 'image/*', onchange: compare });
@@ -62,6 +62,7 @@ function photoComparison(picks, byId, section) {
         const attempt = request;
         preview.replaceChildren(referencePicture(reference.samples[0], target.nameKo));
         resultPicture.replaceChildren();
+        status.removeAttribute('data-outcome');
         status.textContent = '';
         if (!file) return;
         if ((file.type && !file.type.startsWith('image/')) || file.size > 15 * 1024 * 1024) {
@@ -80,25 +81,31 @@ function photoComparison(picks, byId, section) {
         }
         if (request !== attempt) return;
         preview.prepend(h('figure', { class: 'visit-picture' }, userPhoto, h('figcaption', { class: 'small' }, '내 사진')));
-        status.textContent = '사진을 비교하는 중이에요. 처음에는 모델을 내려받아요.';
+        status.textContent = `사진 속 장미가 ${target.nameKo}인지 판정하는 중이에요. 처음에는 모델을 내려받아요.`;
         try {
           const features = await describePhoto(file);
           if (request !== attempt) return;
           const result = photoResult(target.id, features, references);
-          if (result.status === 'similar') {
-            status.textContent = `고른 장미와 닮았어요. 표찰에 ${target.nameKo}라고 적혀 있는지 확인해 보세요.`;
+          status.dataset.outcome = result.status;
+          if (result.status === 'found') {
+            onFound(target.id);
+            status.replaceChildren(
+              h('strong', {}, '찾았어요!'),
+              h('p', {}, `관찰 기록에 ${target.nameKo} 사진 판정을 저장했어요.`));
             preview.lastElementChild.replaceWith(referencePicture(result.match.sample, target.nameKo));
-          } else if (result.status === 'other') {
-            const alternative = byId.get(result.match.id).nameKo;
-            status.textContent = `${alternative}의 기준 사진과 더 닮았어요. 현장 표찰로 확인해 보세요.`;
-            resultPicture.replaceChildren(referencePicture(result.match.sample, alternative));
           } else {
-            status.textContent = '사진으로 구분하기 어려워요. 꽃을 가까이 찍거나 현장 표찰을 확인해 주세요.';
+            const alternative = result.match && byId.get(result.match.id).nameKo;
+            status.replaceChildren(
+              h('strong', {}, '아직 찾지 못했어요'),
+              h('p', {}, alternative
+                ? `올린 사진은 ${alternative}에 더 가까워요. ${target.nameKo} 표찰을 살펴보고 다시 찍어 보세요.`
+                : `올린 사진에서 ${target.nameKo} 품종을 확인하기 어려워요. 꽃을 가까이 찍어 다시 올려 주세요.`));
+            if (alternative) resultPicture.replaceChildren(referencePicture(result.match.sample, alternative));
           }
         } catch {
           if (request === attempt) {
             choose.value = '';
-            status.textContent = '사진을 비교하지 못했어요. 인터넷 연결을 확인하고 다시 시도하거나 표찰을 확인해 주세요.';
+            status.textContent = '사진을 판정하지 못했어요. 인터넷 연결을 확인하고 다시 시도해 주세요.';
           }
         }
       }
@@ -111,7 +118,7 @@ function photoComparison(picks, byId, section) {
     }
 
     content.replaceChildren(
-      h('label', { class: 'select' }, h('span', {}, '비교할 장미'), select),
+      h('div', { class: 'select' }, h('label', { for: 'visit-target' }, '찾을 장미'), select),
       controls);
     showTarget();
   }).catch(() => {
@@ -123,7 +130,7 @@ function photoComparison(picks, byId, section) {
 
 export function render(root, { data }) {
   const picks = pickedVarieties(data);
-  root.append(pageHeader(title, '등록 화단에서 장미를 찾아보고, 품종 표찰에서 이름을 확인해요.'));
+  root.append(pageHeader(title, '등록 화단에 들러 사진을 올리면 고른 장미를 찾았는지 판정해요.'));
 
   if (!picks.length) {
     root.append(h('a', { class: 'btn btn-primary', href: '#/finder' }, '찾아갈 장미 고르기'));
@@ -141,34 +148,51 @@ export function render(root, { data }) {
     unlisted.length ? h('p', {}, `등록 화단을 확인할 수 없는 장미: ${unlisted.map((v) => v.nameKo).join(' · ')}`) : null);
 
   const observed = new Set(getState().observed ?? []);
+  const foundByPhoto = new Set(getState().foundByPhoto ?? []);
+  const photoRecords = new Map();
   const progress = h('p', { role: 'status', class: 'visit-progress' });
   const updateProgress = () => {
-    const done = picks.filter((v) => observed.has(v.id)).length;
-    progress.textContent = done === picks.length ? `고른 장미 ${done}종을 모두 확인했어요.` : `${picks.length}종 중 ${done}종 확인`;
+    const done = picks.filter((v) => observed.has(v.id) || foundByPhoto.has(v.id)).length;
+    progress.textContent = done === picks.length ? `고른 장미 ${done}종을 모두 찾았어요!` : `${picks.length}종 중 ${done}종 찾음`;
+  };
+  const recordPhoto = (id, found) => {
+    if (found) foundByPhoto.add(id);
+    else foundByPhoto.delete(id);
+    setState({ foundByPhoto: [...foundByPhoto] }, { silent: true });
+    photoRecords.get(id).hidden = !found;
+    updateProgress();
   };
   updateProgress();
 
   const checklist = h('section', { class: 'panel' },
     h('h2', {}, '현장 관찰 기록'),
     progress,
-    h('ul', { class: 'slots' }, picks.map((v) => h('li', { class: 'slot visit-check' },
-      h('div', { class: 'slot-body' },
-        h('b', {}, v.nameKo),
-        h('div', { class: 'chips' }, colorChip(v.colorGroup)),
-        v.gardens.length ? h('p', { class: 'muted small' }, gardenText(v)) : null),
-      h('label', { class: 'visit-confirm' },
-        h('input', {
-          type: 'checkbox', checked: observed.has(v.id), 'aria-label': `${v.nameKo} 표찰 확인`,
-          onchange: (event) => {
-            if (event.currentTarget.checked) observed.add(v.id);
-            else observed.delete(v.id);
-            setState({ observed: [...observed] }, { silent: true });
-            updateProgress();
-          },
-        }), '표찰 확인')))));
+    h('ul', { class: 'slots' }, picks.map((v) => {
+      const photoRecord = h('span', { class: 'visit-photo-record small', hidden: !foundByPhoto.has(v.id) },
+        '사진으로 찾음 ',
+        h('button', { type: 'button', class: 'visit-undo', 'aria-label': `${v.nameKo} 사진 판정 취소`,
+          onclick: () => recordPhoto(v.id, false) }, '취소'));
+      photoRecords.set(v.id, photoRecord);
+      return h('li', { class: 'slot visit-check' },
+        h('div', { class: 'slot-body' },
+          h('b', {}, v.nameKo),
+          h('div', { class: 'chips' }, colorChip(v.colorGroup)),
+          v.gardens.length ? h('p', { class: 'muted small' }, gardenText(v)) : null,
+          photoRecord),
+        h('label', { class: 'visit-confirm' },
+          h('input', {
+            type: 'checkbox', checked: observed.has(v.id), 'aria-label': `${v.nameKo} 표찰 확인`,
+            onchange: (event) => {
+              if (event.currentTarget.checked) observed.add(v.id);
+              else observed.delete(v.id);
+              setState({ observed: [...observed] }, { silent: true });
+              updateProgress();
+            },
+          }), '표찰 확인'));
+    })));
 
   const compare = h('section', { class: 'panel' });
-  root.append(visitList, checklist, compare,
+  root.append(visitList, compare, checklist,
     h('a', { class: 'btn', href: '#/design' }, '내 화단으로 돌아가기'));
-  return photoComparison(picks, data.byId, compare);
+  return photoMission(picks, data.byId, compare, (id) => recordPhoto(id, true));
 }

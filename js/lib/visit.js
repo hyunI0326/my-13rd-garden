@@ -19,7 +19,7 @@ export function planVisit(varieties) {
   return { stops, unlisted };
 }
 
-// 사진 점수는 확률이 아니다. 기준에 못 미치거나 두 품종이 비슷하면 표찰로 확인한다.
+// 선택한 품종이 비교 기준을 통과해야 미션에서 찾은 것으로 기록한다.
 export function photoResult(targetId, features, references) {
   if (!references.some((reference) => reference.id === targetId)) return { status: 'unavailable' };
   const ranked = references.flatMap(({ id, samples }) => {
@@ -31,6 +31,6 @@ export function photoResult(targetId, features, references) {
   }).sort((a, b) => b.score - a.score);
 
   const [first, second] = ranked;
-  if (!second || first.score < .72 || first.score - second.score < .06) return { status: 'uncertain' };
-  return { status: first.id === targetId ? 'similar' : 'other', match: first };
+  if (!second || first.score < .72 || first.score - second.score < .06) return { status: 'not-found' };
+  return { status: first.id === targetId ? 'found' : 'not-found', match: first };
 }
