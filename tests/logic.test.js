@@ -2,6 +2,7 @@
 import { test, eq, ok } from './harness.js';
 import { judge } from '../js/lib/rules.js';
 import { planVisit, photoResult } from '../js/lib/visit.js';
+import { gardenCover } from '../js/pages/gardens.js';
 import { rankGardens, cosine, profileFromVarieties } from '../js/lib/similarity.js';
 
 const V = (nameKo, lineage, lineageStatus, colorGroup, country) => ({ nameKo, lineage, lineageStatus, colorGroup, country });
@@ -120,4 +121,17 @@ test('사진을 선택한 품종과 비교해 일치 여부만 반환한다', ()
   eq(photoResult('a', [0, 0, 1], references), 'mismatch');
   eq(photoResult('a', [1], references), 'mismatch');
   eq(photoResult('c', [1, 0, 0], references), 'unavailable');
+});
+
+test('화단 사진은 등록된 품종 중 사진이 있는 대표 꽃색 품종을 고른다', () => {
+  const g = { colors: { 분홍: 4, 빨강: 2 }, varietyIds: ['old', 'noPhoto', 'shared', 'red', 'pink'] };
+  const byId = new Map([
+    ['noPhoto', { colorGroup: '분홍', gardens: [{}] }],
+    ['shared', { id: 'shared', photo: 'shared.jpg', colorGroup: '분홍', gardens: [{}, {}] }],
+    ['red', { id: 'red', photo: 'red.jpg', colorGroup: '빨강', gardens: [{}] }],
+    ['pink', { id: 'pink', photo: 'pink.jpg', colorGroup: '분홍', gardens: [{}] }],
+  ]);
+  eq(gardenCover(g, byId).id, 'pink');
+  eq(gardenCover({ ...g, varietyIds: ['old', 'noPhoto', 'shared'] }, byId).id, 'shared');
+  eq(gardenCover({ ...g, varietyIds: ['old', 'noPhoto'] }, byId), undefined);
 });

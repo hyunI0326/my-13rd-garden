@@ -1,6 +1,5 @@
-// 3번 기능: 화단 성격 비교표. 화단 하나가 한 줄이라 위아래로 훑으며 비교한다.
-// 닮은 화단 비교는 설계 화면(design.js)에서 보여 준다.
-import { h, pageHeader, swatch } from '../ui.js';
+// 화단에 등록된 장미 사진과 꽃색·계통·육성국 구성을 카드에 담는다.
+import { h, pageHeader, photo, swatch } from '../ui.js';
 import { COLOR_GROUPS, LINEAGES } from '../lib/constants.js';
 
 export const title = '12개 화단 둘러보기';
@@ -32,14 +31,24 @@ export function traits(g) {
   ];
 }
 
+export function gardenCover(g, byId) {
+  const varieties = g.varietyIds.map((id) => byId.get(id)).filter((v) => v?.photo);
+  const dominantColors = leaders(g.colors);
+  const typical = varieties.filter((v) => dominantColors.includes(v.colorGroup));
+  const listedHereOnly = (v) => v.gardens.length === 1;
+
+  return typical.find(listedHereOnly) ?? varieties.find(listedHereOnly) ?? typical[0] ?? varieties[0];
+}
+
 function colorBar(g, maxCount) {
-  const label = COLOR_GROUPS.filter((c) => g.colors[c.id]).map((c) => `${c.id} ${g.colors[c.id]}`).join(', ');
+  const colors = COLOR_GROUPS.filter((c) => g.colors[c.id]);
+  const label = colors.map((c) => `${c.id} ${g.colors[c.id]}`).join(', ');
   return h('div', { class: 'gbar-track' },
     h('div', {
       class: 'gbar', role: 'img', 'aria-label': `꽃색 ${label}`,
       style: { width: `${(g.count / maxCount) * 100}%` },
     },
-    COLOR_GROUPS.filter((c) => g.colors[c.id]).map((c) => {
+    colors.map((c) => {
       const n = g.colors[c.id];
       const showNum = n / maxCount >= MIN_LABEL_SHARE;
       return h('span', {
@@ -54,36 +63,40 @@ const items = (pairs, more = null) => h('ul', { class: 'inline-list' },
   pairs.map(([k, n]) => h('li', {}, h('b', {}, k), ` ${n}`)),
   more ? h('li', { class: 'muted' }, more) : null);
 
-function row(g, maxCount) {
+function card(g, maxCount, cover) {
   const lineageOrder = [...LINEAGES.map((l) => l.id), '미기재'];
   const lineagePairs = lineageOrder.filter((k) => g.lineages[k]).map((k) => [k, g.lineages[k]]);
   const countryPairs = sorted(g.countries);
   const shown = countryPairs.slice(0, 3);
   const rest = countryPairs.length - shown.length;
+  const photoPanel = cover
+    ? h('figure', { class: 'garden-cover' },
+        photo(cover), h('figcaption', { class: 'small muted' }, `등록 품종 사진 · ${cover.nameKo}`))
+    : h('div', { class: 'garden-cover' },
+        h('div', { class: 'photo photo-fallback' }, h('span', {}, '등록 품종 사진이 없어요.')));
 
-  return h('li', { class: 'grow' },
-    h('div', { class: 'gcell gname' },
-      h('h2', {}, `${g.god} 화단`),
-      h('span', { class: 'muted small' }, `${g.code} · ${g.count}종`),
-      h('ul', { class: 'tags' }, traits(g).map((t) => h('li', {}, t)))),
-    h('div', { class: 'gcell gcolors' }, h('span', { class: 'cell-label' }, '꽃색'), colorBar(g, maxCount)),
-    h('div', { class: 'gcell' }, h('span', { class: 'cell-label' }, '계통'), items(lineagePairs)),
-    h('div', { class: 'gcell' }, h('span', { class: 'cell-label' }, '육성국'),
-      items(shown, rest > 0 ? `외 ${rest}개국` : null)),
-    h('div', { class: 'gcell gaction' },
-      h('a', { class: 'btn btn-small', href: `#/finder?garden=${g.code}`, 'aria-label': `${g.god} 화단 장미 보기` }, '장미 보기')));
+  return h('li', { class: 'garden-card' },
+    photoPanel,
+    h('div', { class: 'garden-card-body' },
+      h('div', { class: 'garden-card-title' },
+        h('h2', {}, `${g.god} 화단`),
+        h('span', { class: 'small muted' }, `${g.code} · ${g.count}종`)),
+      h('ul', { class: 'tags' }, traits(g).map((t) => h('li', {}, t))),
+      h('dl', { class: 'facts garden-facts' },
+        h('dt', {}, '꽃색'), h('dd', {}, colorBar(g, maxCount)),
+        h('dt', {}, '계통'), h('dd', {}, items(lineagePairs)),
+        h('dt', {}, '육성국'), h('dd', {}, items(shown, rest > 0 ? `외 ${rest}개국` : null))),
+      h('a', { class: 'btn garden-link', href: `#/finder?garden=${g.code}`, 'aria-label': `${g.god} 화단 장미 보기` }, '장미 보기')));
 }
 
 export function render(root, { data }) {
-  const maxCount = Math.max(...data.gardens.map((g) => g.count));
+  const maxCount = Math.max(1, ...data.gardens.map((g) => g.count));
 
   root.append(
-    pageHeader(title, '화단마다 장미 구성이 달라요. 막대 길이는 품종 수, 색 칸은 꽃색별 품종 수예요.'),
+    pageHeader(title, '화단별 장미 사진과 구성을 살펴보세요. 막대 길이는 품종 수, 색 칸은 꽃색별 품종 수예요.'),
     h('ul', { class: 'legend legend-top', 'aria-label': '꽃색 범례' },
       COLOR_GROUPS.map((c) => h('li', {}, swatch(c.id, 12), c.id))),
-    h('div', { class: 'gtable' },
-      h('div', { class: 'ghead', 'aria-hidden': 'true' },
-        ['화단', '꽃색 구성', '계통', '육성국', ''].map((t) => h('span', {}, t))),
-      h('ol', { class: 'grows' }, data.gardens.map((g) => row(g, maxCount)))),
+    h('ul', { class: 'grid garden-grid' },
+      data.gardens.map((g) => card(g, maxCount, gardenCover(g, data.byId)))),
   );
 }
