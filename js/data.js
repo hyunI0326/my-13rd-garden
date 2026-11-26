@@ -23,6 +23,7 @@ async function getJson(name) {
 }
 
 export const loadPhotoReferences = () => getJson('photo-references');
+export const loadPhotoClassifier = () => getJson('photo-classifier');
 
 export async function loadData() {
   if (cache) return cache;

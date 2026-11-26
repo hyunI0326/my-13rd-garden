@@ -46,6 +46,8 @@ CSS·JS·데이터를 모두 넣은 HTML 한 장이라 더블클릭으로 바로
 
 `data/photo-references.json`에는 모델 특징 벡터와 Wikimedia Commons 기준 사진의 저자·이용 조건·출처를 담았습니다. 벡터는 `js/lib/photo-model.js`에 고정한 모델 버전으로 이미지 가운데 가로·세로 75%를 잘라 만들었습니다. 같은 품종 판정에는 선택한 품종이 기준 점수와 후보 간 점수 차이를 모두 통과해야 합니다.
 
+`#/visit?model=linear`에서는 같은 DINOv2 특징을 5품종으로 학습한 실험 분류기(`data/photo-classifier.json`)에 넣어 판별합니다. 장미 찾아가기 화면에서 두 판별 방식을 선택할 수 있습니다.
+
 ## 테스트
 
 ```bash

@@ -1,5 +1,6 @@
-import { loadPhotoReferences } from '../data.js';
-import { describePhoto } from '../lib/photo-model.js';
+import { loadPhotoClassifier, loadPhotoReferences } from '../data.js';
+import { cultivarVerdict } from '../lib/photo-classifier.js';
+import { describePhoto, PHOTO_FEATURES } from '../lib/photo-model.js';
 import { photoResult, planVisit } from '../lib/visit.js';
 import { getState, setState } from '../state.js';
 import { h, pageHeader, colorChip, gardenText } from '../ui.js';
@@ -7,9 +8,14 @@ import { pickedVarieties } from './design.js';
 
 export const title = '내가 고른 장미 찾아가기';
 
-function photoCheck(picks, byId, section) {
+function photoCheck(picks, byId, section, experimental) {
   const content = h('div', {}, h('p', { role: 'status' }, '품종 목록을 불러오는 중이에요.'));
-  section.append(h('h2', {}, '꽃 사진으로 품종 판별'), content);
+  section.append(h('h2', {}, '꽃 사진으로 품종 판별'),
+    h('p', { class: 'muted small' },
+      h('strong', {}, experimental ? '실험 분류기' : '기준 사진 비교'), ' · ',
+      h('a', { href: experimental ? '#/visit' : '#/visit?model=linear' },
+        experimental ? '기준 사진으로 비교' : '실험 분류기로 판별')),
+    content);
 
   let request = 0;
   let previewUrl;
@@ -20,12 +26,18 @@ function photoCheck(picks, byId, section) {
     previewUrl = undefined;
   };
 
-  loadPhotoReferences().then((catalog) => {
+  const loadCatalog = experimental ? loadPhotoClassifier : loadPhotoReferences;
+  loadCatalog().then((catalog) => {
     if (closed) return;
-    const references = catalog.filter(({ id }) => byId.has(id));
-    const supported = new Set(references.map(({ id }) => id));
+    if (experimental && (catalog.schema !== 1
+        || Object.entries(PHOTO_FEATURES).some(([key, value]) => catalog[key] !== value))) {
+      throw new Error('사진 특징 추출 모델과 실험 분류기의 버전이 달라요.');
+    }
+    const references = experimental ? [] : catalog.filter(({ id }) => byId.has(id));
+    const supportedIds = experimental ? catalog.labels : references.map(({ id }) => id);
+    const supported = new Set(supportedIds.filter((id) => byId.has(id)));
     const selected = new Set(picks.map(({ id }) => id));
-    const options = [...picks, ...references.filter(({ id }) => !selected.has(id)).map(({ id }) => byId.get(id))];
+    const options = [...picks, ...[...supported].filter((id) => !selected.has(id)).map((id) => byId.get(id))];
     const controls = h('div');
     const select = h('select', { id: 'visit-target', onchange: showTarget },
       h('option', { value: '' }, '품종 선택'),
@@ -76,7 +88,8 @@ function photoCheck(picks, byId, section) {
         try {
           const features = await describePhoto(file);
           if (request !== attempt) return;
-          const verdict = photoResult(target.id, features, references);
+          const verdict = experimental ? cultivarVerdict(target.id, features, catalog)
+            : photoResult(target.id, features, references);
           status.dataset.outcome = verdict;
           status.textContent = verdict === 'match' ? '같은 품종' : '품종 불일치';
         } catch {
@@ -99,17 +112,19 @@ function photoCheck(picks, byId, section) {
       controls);
     showTarget();
   }).catch(() => {
-    if (!closed) content.replaceChildren(h('p', { role: 'status' }, '품종 목록을 불러올 수 없어요. 새로고침해 주세요.'));
+    if (!closed) content.replaceChildren(h('p', { role: 'status' }, experimental
+      ? '실험 분류기를 불러올 수 없어요. 기준 사진으로 비교하거나 새로고침해 주세요.'
+      : '품종 목록을 불러올 수 없어요. 새로고침해 주세요.'));
   });
 
   return () => { closed = true; clearPhoto(); };
 }
 
-export function render(root, { data }) {
+export function render(root, { data, params }) {
   const picks = pickedVarieties(data);
   const photoPanel = h('section', { class: 'panel visit-photo-panel' });
   root.append(pageHeader(title, '비교할 품종을 고르고 꽃 사진을 올려 보세요.'), photoPanel);
-  const cleanup = photoCheck(picks, data.byId, photoPanel);
+  const cleanup = photoCheck(picks, data.byId, photoPanel, params.get('model') === 'linear');
 
   if (!picks.length) {
     root.append(h('a', { class: 'btn btn-primary', href: '#/finder' }, '찾아갈 장미 고르기'));

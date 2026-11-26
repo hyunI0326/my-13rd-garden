@@ -19,7 +19,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "dist" / "올팍의_13번째_화단.html"
 ENTRY = "js/main.js"
-EMBED = ["varieties.json", "gardens.json", "quality.json", "roses.json", "roses_clean.csv", "photo-references.json"]
+EMBED = ["varieties.json", "gardens.json", "quality.json", "roses.json", "roses_clean.csv", "photo-references.json",
+         "photo-classifier.json"]
 
 RE_NAMED = re.compile(r"^import\s*\{([^}]*)\}\s*from\s*'([^']+)';", re.M)
 RE_NS = re.compile(r"^import\s*\*\s*as\s+(\w+)\s+from\s*'([^']+)';", re.M)

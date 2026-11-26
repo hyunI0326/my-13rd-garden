@@ -1,6 +1,7 @@
 // 판정·유사도 로직 테스트. 픽스처는 data/varieties.json의 실제 품종 값을 옮겨 적었다.
 import { test, eq, ok } from './harness.js';
 import { judge } from '../js/lib/rules.js';
+import { cultivarVerdict } from '../js/lib/photo-classifier.js';
 import { planVisit, photoResult } from '../js/lib/visit.js';
 import { gardenCover } from '../js/pages/gardens.js';
 import { rankGardens, cosine, profileFromVarieties } from '../js/lib/similarity.js';
@@ -121,6 +122,17 @@ test('사진을 선택한 품종과 비교해 일치 여부만 반환한다', ()
   eq(photoResult('a', [0, 0, 1], references), 'mismatch');
   eq(photoResult('a', [1], references), 'mismatch');
   eq(photoResult('c', [1, 0, 0], references), 'unavailable');
+});
+
+test('실험 분류기는 선택 품종이 1위이고 기준을 통과할 때만 일치로 판정한다', () => {
+  const classifier = {
+    labels: ['a', 'b'], dimension: 2, weights: [[1, 0], [0, 1]], bias: [0, 0],
+    minScore: .8, minMargin: .15,
+  };
+  eq(cultivarVerdict('a', new Float32Array([2, 0]), classifier), 'match');
+  eq(cultivarVerdict('b', [2, 0], classifier), 'mismatch');
+  eq(cultivarVerdict('a', [1, 1], classifier), 'mismatch');
+  eq(cultivarVerdict('c', [2, 0], classifier), 'unavailable');
 });
 
 test('화단 사진은 등록된 품종 중 사진이 있는 대표 꽃색 품종을 고른다', () => {
