@@ -26,7 +26,7 @@ TEAM_COLLECTED_AT = "2026-11-18"  # 자동 수집 기록이 없을 때 (팀이 �
 SOURCES = [
     {"name": "올림픽공원 장미화단 안내 (12개 화단 품종 목록)",
      "org": "한국체육산업개발", "url": "https://www.ksponco.or.kr/olympicpark/menu.es?mid=a20403040100",
-     "how": "화단별 목록(C01~C12)을 하루 한 번 자동으로 받아 정리", "used": True},
+     "how": "화단별 목록(C01~C12)을 수집 스크립트로 받아 정리", "used": True},
     {"name": "올림픽공원 장미광장소개 (계통별 특성 설명)",
      "org": "한국체육산업개발", "url": "https://www.ksponco.or.kr/olympicpark/menu.es?mid=a20403010000",
      "how": "계통(HT·AT·FL·LA·CL) 설명 문구를 인용", "used": True},

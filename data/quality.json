@@ -4,7 +4,7 @@
    "name": "올림픽공원 장미화단 안내 (12개 화단 품종 목록)",
    "org": "한국체육산업개발",
    "url": "https://www.ksponco.or.kr/olympicpark/menu.es?mid=a20403040100",
-   "how": "화단별 목록(C01~C12)을 하루 한 번 자동으로 받아 정리",
+   "how": "화단별 목록(C01~C12)을 수집 스크립트로 받아 정리",
    "used": true
   },
   {
@@ -66,7 +66,7 @@
    "group": "빨강",
    "method": "manual",
    "keyword": null,
-   "note": "임시 지정 - 11/21 확정 필요",
+   "note": "검붉은=짙은 빨강. '붉은'은 규칙 키워드 '적'과 글자가 달라 손으로 지정",
    "review": false,
    "alsoHits": []
   },
@@ -132,7 +132,7 @@
    "group": "주황",
    "method": "manual",
    "keyword": null,
-   "note": "등색(橙色)=주황 - 11/21 확정 필요",
+   "note": "등색(橙色)=주황",
    "review": false,
    "alsoHits": []
   },
@@ -303,7 +303,7 @@
    "group": "빨강",
    "method": "manual",
    "keyword": null,
-   "note": "임시 지정 - 주황으로 볼지 11/21 확정 필요",
+   "note": "붉은 갈색 계열이라 빨강으로 지정",
    "review": false,
    "alsoHits": []
   },
@@ -365,7 +365,7 @@
    "group": "빨강",
    "method": "manual",
    "keyword": null,
-   "note": "임시 지정 - 11/21 확정 필요",
+   "note": "'붉은'은 규칙 키워드 '적'과 글자가 달라 손으로 지정",
    "review": false,
    "alsoHits": []
   },
@@ -398,7 +398,7 @@
    "group": "주황",
    "method": "manual",
    "keyword": null,
-   "note": "코랄(산호)과 같은 색 - 11/21 확정 필요",
+   "note": "코랄(산호)과 같은 색",
    "review": false,
    "alsoHits": []
   },
@@ -585,7 +585,7 @@
    "group": "흰색",
    "method": "manual",
    "keyword": null,
-   "note": "임시 지정 - 11/21 확정 필요",
+   "note": "크림·아이보리처럼 흰색 계열로 지정",
    "review": false,
    "alsoHits": []
   },

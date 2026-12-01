@@ -15,13 +15,13 @@ const DOWNLOADS = [
 
 const METHOD_TEXT = { rule: '규칙', manual: '손으로 지정' };
 
-const METHOD_LABEL = { auto: '하루 한 번 자동 수집', team: '팀이 직접 수집' };
+const METHOD_LABEL = { auto: '수집 스크립트로 공개 목록 수집', team: '팀이 직접 수집' };
 
 function sourcesSection(q) {
   const link = (url, text) => h('a', { href: url, target: '_blank', rel: 'noopener' }, text);
   return h('section', { class: 'panel' }, h('h2', {}, '데이터 출처와 갱신'),
     h('p', {}, h('b', {}, `기준 시각 ${q.collectedAtFull.replace('T', ' ').replace('+09:00', '')}`),
-      ` · ${METHOD_LABEL[q.collectMethod] || q.collectMethod}. 받은 내용이 비었거나 크게 줄면 저장하지 않고 직전 데이터를 그대로 씁니다.`),
+      ` · ${METHOD_LABEL[q.collectMethod] || q.collectMethod}. 다시 수집할 때 받은 내용이 비었거나 크게 줄면 저장하지 않고 직전 데이터를 그대로 씁니다.`),
     h('div', { class: 'table-wrap' }, h('table', {},
       h('thead', {}, h('tr', {}, ['출처', '제공', '이 서비스에서 쓰는 방법'].map((t) => h('th', {}, t)))),
       h('tbody', {}, q.sources.map((s) => h('tr', {}, h('td', {}, link(s.url, s.name)), h('td', {}, s.org), h('td', {}, s.how)))))),

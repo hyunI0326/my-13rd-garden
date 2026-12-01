@@ -3,7 +3,7 @@
     python3 scripts/fetch_roses.py            # 받아서 바뀐 점을 보여 주고 저장
     python3 scripts/fetch_roses.py --dry-run  # 저장하지 않고 비교만
 
-GitHub Actions가 하루 한 번 실행한다. 키 없이 GET으로 받는 공개 주소다.
+갱신할 때 직접 실행한다. 키 없이 GET으로 받는 공개 주소다.
 받은 내용이 이상하면(화단이 비었거나 행이 크게 줄었으면) 기존 파일을 건드리지 않고 실패로 끝낸다.
 → 사이트는 마지막으로 정상이던 데이터로 계속 배포된다.
 """

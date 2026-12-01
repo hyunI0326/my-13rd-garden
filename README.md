@@ -14,15 +14,16 @@ python3 scripts/build_data.py          # raw/ CSV → data/*.json, data/roses_cl
 python3 -m http.server 8613            # http://localhost:8613
 ```
 
-### 데이터 자동 갱신
+### 데이터 갱신
 
-- GitHub Actions가 매일 한국 시각 03:00에 `fetch_roses.py` → `build_data.py` → 테스트 → 배포를 돈다
+- 지금은 예약 실행이 꺼져 있다. 갱신할 때 `fetch_roses.py` → `build_data.py` → 테스트를 직접 돌리고 커밋한다
+  (main에 올리면 Actions가 정제·테스트를 다시 돈다)
 - 받은 내용이 비었거나 행이 20% 넘게 줄면 저장하지 않고 직전 데이터로 배포한다
 - 품종 목록이 실제로 바뀐 날만 `raw/`·`data/`를 커밋한다 → 커밋 기록이 곧 데이터 변경 기록
 - 새 꽃색 표기가 생기면 `build_data.py`가 멈춘다(배포도 멈추고 사이트는 직전 상태 유지).
   `scripts/color_exceptions.csv`에 한 줄 추가하면 다시 돈다
-- 공개 저장소는 60일 동안 활동이 없으면 GitHub가 예약 실행을 꺼 버린다. 데이터가 오래 안 바뀌면
-  Actions 탭에서 다시 켜거나 아무 커밋이나 올린다 (2028년까지 운영 시 주의)
+- 예약 실행을 다시 켜면: 공개 저장소는 60일 동안 활동이 없으면 GitHub가 예약 실행을 꺼 버린다
+  (2028년까지 운영 시 주의)
 - 공공데이터포털 데이터셋 상태 문구는 `build_data.py`의 `DATASETS`에서 고친다 (활용신청·대조 후)
 - `raw/roses_by_garden_team_20261118.csv`: 팀이 손으로 모은 원본. 2026-11-19 자동 수집과 비교하니
   내용은 같고 띄어쓰기('한 국', 끝 공백 21행)만 달랐다
@@ -60,7 +61,7 @@ Node가 없으면 서버를 띄우고 `http://localhost:8613/tests/` 를 연다.
 ## 구조
 
 ```
-raw/roses_by_garden.csv      공사 화단 목록 (fetch_roses.py가 매일 갱신)
+raw/roses_by_garden.csv      공사 화단 목록 (fetch_roses.py로 갱신)
 scripts/fetch_roses.py       자동 수집 (실패하면 기존 파일 유지)
 scripts/build_data.py        정제: 육성국 오타, 꽃색 7묶음, 계통 불일치·미기재 플래그
 scripts/color_exceptions.csv 규칙에 안 걸리는 꽃색 손 지정표 (원문 → 묶음)
